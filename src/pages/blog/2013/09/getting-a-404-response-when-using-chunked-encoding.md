@@ -11,14 +11,14 @@ tags:
     - HTTP
 ---
 
-I had an ASP.NET site hosted on IIS and I was getting a 404 response whenever I added a “Transfer-Encoding: chunked” HTTP header. The point of using chunked encoding on a request is that if you want to upload a large file you can do it in pieces and show a reasonable progress bar (rather than just a spinner). It is really only useful if you are sending large files – it makes the overall request larger.
+I had an ASP.NET site hosted on IIS and I was getting a 404 response whenever I added a "Transfer-Encoding: chunked" HTTP header. The point of using chunked encoding on a request is that if you want to upload a large file you can do it in pieces and show a reasonable progress bar (rather than just a spinner). It is really only useful if you are sending large files – it makes the overall request larger.
 
-But if the server didn’t support chunking (IIS does by default) I would expect either…
+But if the server didn't support chunking (IIS does by default) I would expect either…
 
 - A 500 range exception – the server would error because it might interpret the first chunk as the whole message
-- A success response (you could get this if the server wasn’t using the body of the request).
+- A success response (you could get this if the server wasn't using the body of the request).
 
-But a 404 error seemed odd – it didn’t even feature the “x-powered-by: asp.net” response header, which suggested it hadn’t even got to the aspnet isapi dll.
+But a 404 error seemed odd – it didn't even feature the "x-powered-by: asp.net" response header, which suggested it hadn't even got to the aspnet isapi dll.
 
 [I tried asking on Stack Overflow](https://stackoverflow.com/questions/18920422/transfer-encoding-chunked-causes-404-the-system-cannot-find-the-file-specified), but nobody had come across this issue. Luckily, a clever chap I worked with a while back called James came to my rescue on social media and mentioned an IIS extension called URLScan.
 
@@ -28,10 +28,10 @@ A quick look at the documentation revealed that:
 
 And a check on the server confirmed that the extension was indeed installed (you can find it in a directory along the lines of… `C:\Windows\System32\inetsrv\URLScan`
 
-In this folder, you will find a file named “URLScan.ini”, which you can fire up in a text editor. There will be a section headed “\[DenyHeaders\]”, which most likely contains “transfer-encoding:”.
+In this folder, you will find a file named "URLScan.ini", which you can fire up in a text editor. There will be a section headed "\[DenyHeaders\]", which most likely contains "transfer-encoding:".
 
 It is this line that tells URLScan to reject all requests that contain this header, which means you get the 404 response.
 
-Just delete the “transfer-encoding:” line from this section to enable chunked transfers.
+Just delete the "transfer-encoding:" line from this section to enable chunked transfers.
 
 A massive thank you to James!

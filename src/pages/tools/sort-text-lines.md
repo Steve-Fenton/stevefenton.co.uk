@@ -25,19 +25,19 @@ const removeDuplicatesCheckbox = document.getElementById('remove-duplicates');
 // Add click event listener to the sort button
 sortButton.addEventListener('click', function() {
     const text = textarea.value;
-    
+
     let lines = text
         .split('\n')
         .filter(line => line.trim() !== '');
-    
+
     if (removeDuplicatesCheckbox.checked) {
         lines = [...new Set(lines)];
     }
-    
+
     const sortedText = lines
         .sort()
         .join('\n') + '\n';
-    
+
     textarea.value = sortedText;
 });
 

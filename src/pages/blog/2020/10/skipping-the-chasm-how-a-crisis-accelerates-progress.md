@@ -63,11 +63,11 @@ The next phase will be disruptive to The Late Majority and devastating to Laggar
 
 Finally, we reach the phase where the best tech talent is only available remotely. If you haven't adopted by this stage, you'll be working out the details while others are flying. Any competitive advantage will have been lost and you'll be spending even more money that The Early Adopters just trying to catch up to them.
 
-## Prove it!
+## Prove it
 
 The writing is on the wall. Microsoft have invested a ton of effort into Microsoft Teams, researching remote work fatigue and introducing features that reduce it. They've quickly made Teams the most compelling tool for remote workforces. On top of this Microsoft has announced its own move to a hybrid workforce. Those who opt to work remotely for more than half their time lose a permadesk at the office, but can use a pool of office space when they need to visit HQ.
 
-## Why?!!
+## Why?
 
 The old script of working hard to fund a retirement has been torn up. Not many people hold out much hope of having a dream lifestyle when they step back from the workforce at the ever increasing retirement age. People are realising that if you want to live a life, you need to do that *while you are working*. Once again, the Innovators and The Early Adopters are selling this as part of the package. Basecamp work four-day weeks for the whole summer, offer generous holiday (including a 30-day paid sabbatical every three years), and strive to promote a healthy balance of work and life. Many other companies are moving in a similar direction.
 

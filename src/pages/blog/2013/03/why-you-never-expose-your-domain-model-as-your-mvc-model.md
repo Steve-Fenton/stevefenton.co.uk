@@ -49,7 +49,7 @@ So in this happy-path example you get the following automatic mapping…
 
 | POST                     | User                     |
 |--------------------------|--------------------------|
-| EmailAddress=abc@def.hij | EmailAddress=abc@def.hij |
+| EmailAddress=<abc@def.hij> | EmailAddress=<abc@def.hij> |
 | FirstName=John           | FirstName=John           |
 | LastName=Smith           | LastName=Smith           |
 |                          | UserId=0                 |

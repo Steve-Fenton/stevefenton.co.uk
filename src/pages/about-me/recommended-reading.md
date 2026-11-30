@@ -15,8 +15,8 @@ You can also read my [DevOps reading list in the DevOps engineer's handbook](htt
 ## <cite itemprop="name">Accelerate: The Science of Lean Software and DevOps</cite>
 
 <span itemprop="author" itemscope="" itemtype="https://schema.org/Person"><span itemprop="name">Nicole Forsgren PhD</span></span>, <span itemprop="author" itemscope="" itemtype="https://schema.org/Person"><span itemprop="name">Jez Humble</span></span>, and <span itemprop="author" itemscope="" itemtype="https://schema.org/Person"><span itemprop="name">Gene Kim</span></span>  
-<span itemprop="description">The amount of research and analysis that has gone into this book is stunning. This is basically a collection of practices that create high performing teams, where each practice has a substantial body of evidence to suggest it really does mean you’re more likely to suceed with your software development. You shouldn’t really be allowed to run a team if you haven’t read it.</span>  
-[Accelerate on Nicole Forsgren’s Website](https://nicolefv.com/book/).
+<span itemprop="description">The amount of research and analysis that has gone into this book is stunning. This is basically a collection of practices that create high performing teams, where each practice has a substantial body of evidence to suggest it really does mean you're more likely to suceed with your software development. You shouldn't really be allowed to run a team if you haven't read it.</span>  
+[Accelerate on Nicole Forsgren's Website](https://nicolefv.com/book/).
 
 </article><article itemscope="" itemtype="http://schema.org/Book">
 
@@ -31,8 +31,8 @@ You can also read my [DevOps reading list in the DevOps engineer's handbook](htt
 ## <cite itemprop="name">99 Bottles of OOP</cite>
 
 <span itemprop="author" itemscope="" itemtype="https://schema.org/Person"><span itemprop="name">Sandi Metz</span></span> and <span itemprop="author" itemscope="" itemtype="https://schema.org/Person"><span itemprop="name">Katrina Owen</span></span>  
-<span itemprop="description">Don’t be put off by the price; this book will level up your programming skills. Great practical examples of test-first development and refactoring.</span>  
-[99 Bottles of OOP on Sandi Metz’ Website](https://www.sandimetz.com/99bottles/).
+<span itemprop="description">Don't be put off by the price; this book will level up your programming skills. Great practical examples of test-first development and refactoring.</span>  
+[99 Bottles of OOP on Sandi Metz' Website](https://www.sandimetz.com/99bottles/).
 
 </article><article itemscope="" itemtype="http://schema.org/Book">
 
@@ -55,7 +55,7 @@ You can also read my [DevOps reading list in the DevOps engineer's handbook](htt
 ## <cite itemprop="name">Toward a Theory of Instruction</cite>
 
 <span itemprop="author" itemscope="" itemtype="https://schema.org/Person"><span itemprop="name">Jerome Bruner</span></span>  
-<span itemprop="description">This is a book about education, written before we were born, proved time and again in practice, and still largely ignored. Although Bruner isn’t talking about programming, much of the material is directly relevant to software teams.</span>  
+<span itemprop="description">This is a book about education, written before we were born, proved time and again in practice, and still largely ignored. Although Bruner isn't talking about programming, much of the material is directly relevant to software teams.</span>  
 [Toward a Theory of Instruction on Wordery](https://wordery.com/toward-a-theory-of-instruction-jerome-bruner-9780674897014).
 
 </article><article itemscope="" itemtype="http://schema.org/Book">
@@ -79,12 +79,12 @@ You can also read my [DevOps reading list in the DevOps engineer's handbook](htt
 ## <cite itemprop="name">Code Complete</cite>
 
 <span itemprop="author" itemscope="" itemtype="https://schema.org/Person"><span itemprop="name">Steve McConnell</span></span>  
-<span itemprop="description">This is a massive volume, but it’s worth the calories. An incredibly well-researched piece of writing about almost all aspects of software development with analysis that keeps echoing through the ages. This is a fundamental read.</span>  
+<span itemprop="description">This is a massive volume, but it's worth the calories. An incredibly well-researched piece of writing about almost all aspects of software development with analysis that keeps echoing through the ages. This is a fundamental read.</span>  
 [Code Complete on Wordery](https://wordery.com/code-complete-steve-mcconnell-9780735619678).
 
 </article><article itemscope="" itemtype="http://schema.org/Book">
 
-## <cite itemprop="name">It Doesn’t Have to be Crazy at Work</cite>
+## <cite itemprop="name">It Doesn't Have to be Crazy at Work</cite>
 
 <span itemprop="author" itemscope="" itemtype="https://schema.org/Person"><span itemprop="name">Jason Fried</span></span> and <span itemprop="author" itemscope="" itemtype="https://schema.org/Person"><span itemprop="name">David Heinemeier Hansson</span></span>  
 <span itemprop="description">An altogether possible alternate reality where work is calm, satisfying, and makes space for your life.</span>  
@@ -95,7 +95,7 @@ You can also read my [DevOps reading list in the DevOps engineer's handbook](htt
 ## <cite itemprop="name">Extreme Programming Explained: Embracing Change</cite>
 
 <span itemprop="author" itemscope="" itemtype="https://schema.org/Person"><span itemprop="name">Kent Beck</span></span>  
-<span itemprop="description">This documents a set of values, principles, and practices that form one of the most complete software development methods around. Not only is it complete, it’s pretty simple to understand, though often hard to do. If you haven’t read this, you won’t notice what pieces might be missing in other methods.</span>  
+<span itemprop="description">This documents a set of values, principles, and practices that form one of the most complete software development methods around. Not only is it complete, it's pretty simple to understand, though often hard to do. If you haven't read this, you won't notice what pieces might be missing in other methods.</span>  
 [Extreme Programming Explained on Wordery](https://wordery.com/extreme-programming-explained-kent-beck-9780321278654).
 
 </article><article itemscope="" itemtype="http://schema.org/Book">
@@ -119,7 +119,7 @@ You can also read my [DevOps reading list in the DevOps engineer's handbook](htt
 ## <cite itemprop="name">The Mythical Man Month</cite>
 
 <span itemprop="author" itemscope="" itemtype="https://schema.org/Person"><span itemprop="name">Frederick P. Brooks Jr</span></span>  
-<span itemprop="description">One of the old ones. Ignore or translate the chapter on microfiche and you’ll be left with a series of excellent essays on software development that will remind you that all the big problems were solved in the 1970s.</span>  
+<span itemprop="description">One of the old ones. Ignore or translate the chapter on microfiche and you'll be left with a series of excellent essays on software development that will remind you that all the big problems were solved in the 1970s.</span>  
 [The Mythical Man Month on Wordery](https://wordery.com/the-mythical-man-month-frederick-p-brooks-jr-9780201835953).
 
 </article><article itemscope="" itemtype="http://schema.org/Book">
@@ -135,7 +135,7 @@ You can also read my [DevOps reading list in the DevOps engineer's handbook](htt
 ## <cite itemprop="name">Good Strategy, Bad Strategy</cite>
 
 <span itemprop="author" itemscope="" itemtype="https://schema.org/Person"><span itemprop="name">Richard Rumelt</span></span>  
-<span itemprop="description">I can’t add a great deal more than the title does. This book is essential reading if you are working on an organisation, product, or team strategy.</span>  
+<span itemprop="description">I can't add a great deal more than the title does. This book is essential reading if you are working on an organisation, product, or team strategy.</span>  
 [Good Strategy, Bad Strategy on Wordery](https://wordery.com/good-strategybad-strategy-richard-rumelt-9781781256176).
 
 </article><article itemscope="" itemtype="http://schema.org/Book">
@@ -143,7 +143,7 @@ You can also read my [DevOps reading list in the DevOps engineer's handbook](htt
 ## <cite itemprop="name">The Practice of Management</cite>
 
 <span itemprop="author" itemscope="" itemtype="https://schema.org/Person"><span itemprop="name">Peter Drucker</span></span>  
-<span itemprop="description">There is a chapter in this book on the management of “Professional Employees”. There weren’t too many programmers around when this book was published, but if ever there was a “Professional Employee”, it’s a programmer (at least, it is if they have read the other recommended books).</span>  
+<span itemprop="description">There is a chapter in this book on the management of "Professional Employees". There weren't too many programmers around when this book was published, but if ever there was a "Professional Employee", it's a programmer (at least, it is if they have read the other recommended books).</span>  
 [The Practice of Management on Wordery](https://wordery.com/the-practice-of-management-peter-drucker-9780750685047).
 
 </article><article itemscope="" itemtype="http://schema.org/Book">

@@ -43,7 +43,7 @@ As you can see, we have used a token for `[page]`; this will be replaced with th
 
 A more complex example would be to have paged lists *per category*. That is possible, too – you can use tokens anywhere in the file path.
 
-For our paged list by category, we’ll add another file within `/pages/`articles/`, but this time we'll use folders and file names to create `category/[category]/[page].astro`. The idea is to generate addresses for each category:
+For our paged list by category, we’ll add another file within `/pages/`articles/`, but this time we'll use folders and file names to create`category/[category]/[page].astro`. The idea is to generate addresses for each category:
 
 ```
 /blog/category/typescript/1/

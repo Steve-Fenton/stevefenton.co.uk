@@ -13,11 +13,11 @@ tags:
 
 ## UPDATE: November 2014
 
-There have been some reports of TypeScript no longer automatically picking up all of the files in the solution, but the most likely cause of this is that the file does not have the correct build action. If you update the build action to “TypeScriptCompile”, it should be automatically pulled in by Visual Studio.
+There have been some reports of TypeScript no longer automatically picking up all of the files in the solution, but the most likely cause of this is that the file does not have the correct build action. If you update the build action to "TypeScriptCompile", it should be automatically pulled in by Visual Studio.
 
 ## Original Article
 
-As of TypeScript 0.9.1 you don’t need to mess about with reference comments in Visual Studio. Here is my test using plain old Visual Studio 2012 with the TypeScript extension:
+As of TypeScript 0.9.1 you don't need to mess about with reference comments in Visual Studio. Here is my test using plain old Visual Studio 2012 with the TypeScript extension:
 
 mod.ts
 
@@ -46,6 +46,6 @@ And this works. It works in the Visual Studio editor and it works when I compile
 </Target>
 ```
 
-This does mean you have to clear up any old TypeScript files you aren’t using as they do make it into the “final.js” file.
+This does mean you have to clear up any old TypeScript files you aren't using as they do make it into the "final.js" file.
 
-Note: Web Essentials 2012 isn’t ready for this change just yet!
+Note: Web Essentials 2012 isn't ready for this change just yet!

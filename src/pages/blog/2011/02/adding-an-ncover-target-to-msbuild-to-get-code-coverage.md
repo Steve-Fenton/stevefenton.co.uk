@@ -104,7 +104,7 @@ And finally, we generate the code coverage analysis by passing the Unit Test Ass
 </Target>
 ```
 
-The end result is that you can browse "http://buildmachine/CoverageReports/" where "buildmachine" is the relevant machine name, and you'll get the full NCover summary and detail in HTML format.
+The end result is that you can browse "<http://build-machine/CoverageReports/>" where "build-machine" is the relevant machine name, and you'll get the full NCover summary and detail in HTML format.
 
 ## Notes on errors
 

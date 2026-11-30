@@ -58,6 +58,7 @@ You can see the inline attribute is added to the `<em>` element, and the block a
 ```
 
 :::aside{.note}
+
 ## Attribute merging
 
 Any standard attributes added by the markdown parser are merged with the attributes you supply in your IAL.

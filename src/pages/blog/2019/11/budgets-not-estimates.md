@@ -39,7 +39,7 @@ For example, the easy case of… "Thirty-percent of users drop out when they get
 
 So, how does it work?
 
-### Start With Why!
+### Start With Why
 
 You need to focus on the problem you need to solve. Approaching this process with a fixed idea of the solution is a sure way to fail. Look at the problem, find out what a solution to the problem is worth, and decide how much of that you want to risk on an experiment. You'll collect data as you go that will help you understand your probably success rate (how many times your first idea works, how many times your second idea works, and so on).
 

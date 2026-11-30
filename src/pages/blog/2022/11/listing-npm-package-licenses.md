@@ -32,9 +32,9 @@ This will generate a comma-separated file with an entry for each package, whethe
 
 | module name                 | license    | repository                              |
 |-----------------------------|------------|-----------------------------------------|
-| @ampproject/remapping@2.2.0 | Apache-2.0 | https://github.com/ampproject/remapping |
-| @astrojs/compiler@0.23.5    | MIT        | https://github.com/withastro/compiler   |
-| @astrojs/compiler@0.29.5    | MIT        | https://github.com/withastro/compiler   |
+| @ampproject/remapping@2.2.0 | Apache-2.0 | <https://github.com/ampproject/remapping> |
+| @astrojs/compiler@0.23.5    | MIT        | <https://github.com/withastro/compiler>   |
+| @astrojs/compiler@0.29.5    | MIT        | <https://github.com/withastro/compiler>   |
 
 ## Automatically check licenses
 

@@ -110,7 +110,6 @@ Our columns are where we get a bit clever. We are using several tricks here.
 - `fit-content` - for the navigation, we have a specific size in mind, so we specify the maximum and let the grid give it as much as it needs
 - `min-content` - for the content we set the width to be *the minimum amount of space needed to show the content without overflow* - more on this shortly
 
-
 ```css
 grid-template-columns: minmax(5vw, 50vw) fit-content(250px) min-content minmax(5vw, 50vw);
 ```

@@ -53,7 +53,7 @@ I am happy for my name to be published.
 
 Having read the MIR consultation, I believe the CMA has reached the correct conclusion. The restriction of browser engines directly prevents meaningful competition on Apple devices. Competition is needed to ensure The Web is able to progress with innovative features, which requires users to be able to access browsers kept in step with developments.
 
-There are parallels with the situation we saw some years ago when Microsoft were required to encourage users to download competing browsers on Windows, even though it was already possible for users to choose to do so. https://www.theguardian.com/technology/2010/mar/02/microsoft
+There are parallels with the situation we saw some years ago when Microsoft were required to encourage users to download competing browsers on Windows, even though it was already possible for users to choose to do so. <https://www.theguardian.com/technology/2010/mar/02/microsoft>
 
 In the article there are two parts I would highlight:
 

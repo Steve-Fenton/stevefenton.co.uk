@@ -16,10 +16,10 @@ tags:
 Justin Etzine had a thought about *Engineer’s Lunch Law*, which he described in the following terms.
 
 > I have a theory. Call it: Engineer’s Lunch Law.
-> 
+>
 > If you get lunch at 11 instead of noon, you can enjoy an hour of uninterrupted productivity from 12-1.
-> 
->  – [Justin Etzine via Twitter](https://twitter.com/Justetz/status/1450900166911741952?s=20)
+>
+> – [Justin Etzine via Twitter](https://twitter.com/Justetz/status/1450900166911741952?s=20)
 
 ## Etzine’s Law
 

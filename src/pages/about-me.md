@@ -11,7 +11,7 @@ Steve Fenton researches the socio-technical systems behind software delivery; ho
 
 He's an eight-time Microsoft MVP (DevOps), a DORA Community Guide, a CD Foundation Governing Board member, and a contributor to the CNCF Platform Engineering Community Group. He's written books on TypeScript, Octopus Deploy, and Web Operations Monitoring, and occasionally writes horror fiction.
 
-A self-described Software Punk, pragmatist-abstractionist, and generalising-generalist, Steve studied _Psychology_ at OSC and the _history of punk (1976-1978)_ at the University of Reading. Those aren't side interests; they're how he thinks.
+A self-described Software Punk, pragmatist-abstractionist, and generalising-generalist, Steve studied *Psychology* at OSC and the *history of punk (1976-1978)* at the University of Reading. Those aren't side interests; they're how he thinks.
 
 - - - - - -
 

@@ -34,7 +34,6 @@ The second is as a filter (B), where you will use it to filter a single column. 
 
 If the filter only makes sense for a specific conversion variable, name it after the metric. For “Checkouts” you can call it “Checkouts After UTM Filter”, for example.
 
-
 :::figure{.inset}
 :img{src="/img/2021/01/segment-vs-filter.jpg" alt="Segement (top left) vs filter (dropped under a column)" loading="lazy"}
 ::figcaption[Showing locations (A) and (B)]

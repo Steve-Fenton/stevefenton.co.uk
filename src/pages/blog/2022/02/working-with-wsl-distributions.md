@@ -87,6 +87,7 @@ Only run the remove command if you are sure you want to delete the whole instanc
 ```powershell
 PS C:\> Remove-Item c:\wsl-distros\exampleubuntu -Recurse -Force
 ```
+
 ## Summary
 
 This describes the basics of creating a custom distro that you can use to spin up instances in a known good state. This can help you avoid growing a nightmare instance that accumulates unnecessary features over time. By keeping a good starter distro, you can have a clean start whenever you need a temporary machine without installing all your essential tools each time.

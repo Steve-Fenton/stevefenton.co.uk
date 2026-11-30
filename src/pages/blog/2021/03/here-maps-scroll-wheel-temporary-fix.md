@@ -53,7 +53,7 @@ Now we just need a little JavaScript to display this when someone scrolls… wit
         if (scrolling) {
             window.clearTimeout(scrollEnd);
             window.setTimeout(heremapScrollEnd, 200);
-	        return;
+         return;
         }
         scrolling = true;
         document.getElementById('map-fixer').style.display = 'block';

@@ -15,6 +15,6 @@ It is very easy to use your sector as a theme to generate ideas and launch a loa
 
 I worked with some very clever programmers who wrote one of the cleverest systems I have seen. Using their product, you could build pretty much any application you could think of. Their clever method of linking together configured concepts with relationships meant you could define and structure data to create whatever program you needed – maybe you wanted an airline flight book system, or an event management program, or a mortgage interest calculator – you could configure it to do anything.
 
-The problem is, when your software can do anything, who do you sell it to? You might be thinking “everyone”, but nobody is in the market for a program that can do anything you like – they want one that does something much more specific.
+The problem is, when your software can do anything, who do you sell it to? You might be thinking "everyone", but nobody is in the market for a program that can do anything you like – they want one that does something much more specific.
 
 So have a think about companies that create software products that are successful. Very few of them are creating suites, or families of products – they are focussed on one product, it does something specific and it does it well.

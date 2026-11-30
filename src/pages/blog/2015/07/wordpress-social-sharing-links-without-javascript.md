@@ -21,18 +21,18 @@ Here is my replacement for social sharing buttons. To avoid JavaScript, you esse
 
 ```php
 <div class="social-sharing">
-	<?php
-		$link = urlencode(get_permalink());
-	?>
-	<ul>
-		<li>Share this on...</li>
-		<li class="twitter"><a href="https://twitter.com/intent/tweet?url=<?php echo $link; ?>" target="_blank">Twitter</a></li>
-		<li class="facebook"><a href="https://facebook.com/sharer.php?u=<?php echo $link; ?>" target="_blank">Facebook</a></li>
-		<li class="google-plus"><a href="https://plus.google.com/share?url=<?php echo $link; ?>" target="_blank">Google+</a></li>
-		<li class="linkedin"><a href="http://www.linkedin.com/shareArticle?mini=true&url=<?php echo $link; ?>" target="_blank">LinkedIn</a></li>
-		<li class="reddit"><a href="http://reddit.com/submit?url=<?php echo $link; ?>" target="_blank">Reddit</a></li>
-		<li class="pinterest"><a href="http://pinterest.com/pin/create/button/?url=<?php echo $link; ?>" target="_blank">Pinterest</a></li>
-	</ul>	
+ <?php
+  $link = urlencode(get_permalink());
+ ?>
+ <ul>
+  <li>Share this on...</li>
+  <li class="twitter"><a href="https://twitter.com/intent/tweet?url=<?php echo $link; ?>" target="_blank">Twitter</a></li>
+  <li class="facebook"><a href="https://facebook.com/sharer.php?u=<?php echo $link; ?>" target="_blank">Facebook</a></li>
+  <li class="google-plus"><a href="https://plus.google.com/share?url=<?php echo $link; ?>" target="_blank">Google+</a></li>
+  <li class="linkedin"><a href="http://www.linkedin.com/shareArticle?mini=true&url=<?php echo $link; ?>" target="_blank">LinkedIn</a></li>
+  <li class="reddit"><a href="http://reddit.com/submit?url=<?php echo $link; ?>" target="_blank">Reddit</a></li>
+  <li class="pinterest"><a href="http://pinterest.com/pin/create/button/?url=<?php echo $link; ?>" target="_blank">Pinterest</a></li>
+ </ul> 
 </div>
 ```
 

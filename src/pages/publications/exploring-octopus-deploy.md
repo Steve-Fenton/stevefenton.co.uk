@@ -48,7 +48,7 @@ The second edition is a complete rewrite of Exploring Octopus Deploy. It has bee
 The first edition paperback was published in 2015 with ISBN 978-1326294441.
 
 The second edition paperback was published in 2024 with ISBN 979-8327759039.
- 
+
 ## Praise for the first edition
 
 > I found this was an excellent starting place to get to grips with Octopus deploy. I recommend it to anyone who wants to understand what it does and can do for them!
@@ -56,7 +56,7 @@ The second edition paperback was published in 2024 with ISBN 979-8327759039.
 > <cite>Graham (Amazon)</cite>
 
 > I enjoyed this book. I wish that it had existed a year ago when I embarked on the journey of implementing Octopus Deploy for a hosting provider and their customers…
-> 
+>
 > <cite>Joakim (Amazon)</cite>
 
 > Was in depth enough to get me up and running without too much guess work.

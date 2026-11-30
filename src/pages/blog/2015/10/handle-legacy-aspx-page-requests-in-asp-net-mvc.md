@@ -20,10 +20,10 @@ By default, these requests won’t be passed to your application so you won’t 
 ```xml
 <!-- ... -->
 <system.webServer>
-	<handlers>
-	  <!-- ... -->
-	  <add name="AspxHandler" path="*.aspx" verb="GET" type="System.Web.Handlers.TransferRequestHandler" preCondition="integratedMode,runtimeVersionv4.0" />
-	</handlers>
+ <handlers>
+   <!-- ... -->
+   <add name="AspxHandler" path="*.aspx" verb="GET" type="System.Web.Handlers.TransferRequestHandler" preCondition="integratedMode,runtimeVersionv4.0" />
+ </handlers>
 </system.webServer>
 ```
 
@@ -50,7 +50,7 @@ public class LegacyRedirectionController : Controller
     public ActionResult Aspx(string permalink)
     {
         ViewBag.PermaLink = permalink;
-	//TODO: redirect, or fetch content - you choose! 
+ //TODO: redirect, or fetch content - you choose! 
         return View();
     }
 }

@@ -12,7 +12,7 @@ tags:
     - TypeScript
 ---
 
-I wrote yesterday about how to [extend native JavaScript objects](/blog/2013/02/extending-native-javascript-objects-in-typescript/). Today, I’m going to show you the extra bits you need to do to use the same code in TypeScript – and get static typing for your extensions.
+I wrote yesterday about how to [extend native JavaScript objects](/blog/2013/02/extending-native-javascript-objects-in-typescript/). Today, I'm going to show you the extra bits you need to do to use the same code in TypeScript – and get static typing for your extensions.
 
 The plain JavaScript looks like this:
 
@@ -28,7 +28,7 @@ document.querySelectorAll('.myClass').onclick(function () {
 });
 ```
 
-In TypeScript, you’ll get compiler warnings if you just try to add directly to built-in objects, so you’ll need to extend the TypeScript definitions with the new information. This is really simple to do because in TypeScript, interfaces are open.
+In TypeScript, you'll get compiler warnings if you just try to add directly to built-in objects, so you'll need to extend the TypeScript definitions with the new information. This is really simple to do because in TypeScript, interfaces are open.
 
 ```typescript
 interface NodeList {

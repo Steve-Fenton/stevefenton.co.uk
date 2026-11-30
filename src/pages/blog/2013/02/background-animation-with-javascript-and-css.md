@@ -15,11 +15,11 @@ tags:
 
 Creating a cool background effect on your web page is really easy and thanks to the innovation of the CSS working group, you can now create really smooth animations using JavaScript to handle events and CSS to do the heavy lifting.
 
-A few years back, you would need to get highly mathmatical to get a smooth animation and you’d end up cranking out lines of code or resorting to including a library in order to make things look nice. This is no longer the case, so chuck your jQuery, mootools and scriptaculous in the bin and crank out great animations in just a couple of lines of code.
+A few years back, you would need to get highly mathmatical to get a smooth animation and you'd end up cranking out lines of code or resorting to including a library in order to make things look nice. This is no longer the case, so chuck your jQuery, mootools and scriptaculous in the bin and crank out great animations in just a couple of lines of code.
 
-So why use JavaScript at all? I want to link my animation to the scroll event – so it will only animate if JavaScript is available. Because of this, I don’t even want to add the animatable images unless JavaScript is available. By adding the images and styles in the same script that adds the event, I end up with a self-contained unit – rather than having to add some HTML to my page, some CSS to my stylesheet and some JavaScript to my scripts – I can now just add the script and it takes care of everything.
+So why use JavaScript at all? I want to link my animation to the scroll event – so it will only animate if JavaScript is available. Because of this, I don't even want to add the animatable images unless JavaScript is available. By adding the images and styles in the same script that adds the event, I end up with a self-contained unit – rather than having to add some HTML to my page, some CSS to my stylesheet and some JavaScript to my scripts – I can now just add the script and it takes care of everything.
 
-I will start of simple and add layers only when I can justify the extra lines of code. Each layer that is added will have a good reason to be there. So let’s start with some scope.
+I will start of simple and add layers only when I can justify the extra lines of code. Each layer that is added will have a good reason to be there. So let's start with some scope.
 
 ## Scope
 
@@ -31,7 +31,7 @@ I want my script to be able to plug in to any website without causing name clash
 }());
 ```
 
-Anything I put inside of this immediately invoked function expression will be restricted in scope to just this function. This means I can safely name things as I like without accidentally adding them into the global scope where they would be available all over the place and might interfere with other scripts. Here’s an example of this in action…
+Anything I put inside of this immediately invoked function expression will be restricted in scope to just this function. This means I can safely name things as I like without accidentally adding them into the global scope where they would be available all over the place and might interfere with other scripts. Here's an example of this in action…
 
 ```javascript
 (function () {
@@ -41,7 +41,7 @@ Anything I put inside of this immediately invoked function expression will be re
 alert(example); // undefined
 ```
 
-Only code inside the block can see the example variable, so as far as the alert is concerned (which is outside the block) it doesn’t exist.
+Only code inside the block can see the example variable, so as far as the alert is concerned (which is outside the block) it doesn't exist.
 
 ## Adding the HTML
 
@@ -58,11 +58,11 @@ I want to add two elements to my page. When the user scrolls up or down, I will 
 }());
 ```
 
-This drops two new elements on the page, but they aren’t yet styled – so now I need to add the styles to the elements.
+This drops two new elements on the page, but they aren't yet styled – so now I need to add the styles to the elements.
 
 ## Adding the CSS
 
-I am going to be adding a bunch of styles and some of them will be different for each element, so I’ll add a function to make that easier to do:
+I am going to be adding a bunch of styles and some of them will be different for each element, so I'll add a function to make that easier to do:
 
 ```javascript
 var applyStyles = function (element, styles) {
@@ -128,7 +128,7 @@ So here is the full script so far. If we run this, we end up with the additional
 
 ## Scroll Event
 
-Now I want to move our elements when the page is scrolled. To do this, I’ll listen to the scroll event on the window. The scrollHandler is the function that will be called each time the page is scrolled and we add this event listener to the scroll event. Inside the scrollHandler function, I just move the upper element by the distance scrolled and the lower element by half the distance scrolled.
+Now I want to move our elements when the page is scrolled. To do this, I'll listen to the scroll event on the window. The scrollHandler is the function that will be called each time the page is scrolled and we add this event listener to the scroll event. Inside the scrollHandler function, I just move the upper element by the distance scrolled and the lower element by half the distance scrolled.
 
 ```javascript
 var scrollHandler = function () {
@@ -144,7 +144,7 @@ if (window.addEventListener) {
 }
 ```
 
-In some browsers, this would actually be enough – the scroll event would be called a great many times and the background would smoothly slide while we were scrolling. Not all browsers work this way, though and things will look jerky and unpolished. I’ll fix that next.
+In some browsers, this would actually be enough – the scroll event would be called a great many times and the background would smoothly slide while we were scrolling. Not all browsers work this way, though and things will look jerky and unpolished. I'll fix that next.
 
 ## CSS Animation
 
@@ -222,7 +222,7 @@ We now have a smooth 5 second animation that looks really nice. You might think 
 
 ## Flip the Background
 
-Because I am repeating the same background image, as the animation runs there are points at which the two images converge. This is a distracting effect that can be easily fixed. I am opting to flip the lower image horizontally, which means the two images won’t have a point at which they converge. This works because the image is asymetrical. You could also offset the element by shifting it down slightly, again to stop the images converging. Once again I’m using CSS to do all the work:
+Because I am repeating the same background image, as the animation runs there are points at which the two images converge. This is a distracting effect that can be easily fixed. I am opting to flip the lower image horizontally, which means the two images won't have a point at which they converge. This works because the image is asymetrical. You could also offset the element by shifting it down slightly, again to stop the images converging. Once again I'm using CSS to do all the work:
 
 ```javascript
 styles = [
@@ -300,4 +300,4 @@ To keep things working as I want, I need to flip the backgroundPosition for the 
 
 ## Summary
 
-So I have created a simple chunk of stand-alone JavaScript, used CSS to do all the heavy lifting and got a really cool effect that is pretty easy to customise. I have used all of the vendor-prefixes for the CSS3 features that may only have experimental support and I’ve done a bit of polishing to make it look better than the unpolished version.
+So I have created a simple chunk of stand-alone JavaScript, used CSS to do all the heavy lifting and got a really cool effect that is pretty easy to customise. I have used all of the vendor-prefixes for the CSS3 features that may only have experimental support and I've done a bit of polishing to make it look better than the unpolished version.

@@ -51,7 +51,7 @@ The current version for manifest files is `v3`. Manifest files contain the wirin
     "icons": {
         "128": "icon-128.png"
     },
-	"background": {
+ "background": {
         "service_worker": "worker.js"
     },
     "permissions": [

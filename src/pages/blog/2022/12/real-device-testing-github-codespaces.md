@@ -48,5 +48,3 @@ If this doesn't work, the most common reason is you forgot to sign in to GitHub 
 ## Summary
 
 Testing a website or web app on a real device used to be really tricky. With Codespaces, it's really easy.
-
-

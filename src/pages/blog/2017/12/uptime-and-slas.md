@@ -22,7 +22,7 @@ Having helped a number of businesses understand what uptime and SLAs are, and ho
 - Downtime is when something unexpected happens
 - 99.9% and 99.999% are practically the same
 - An SLA is how much uptime there will be
-- 
+-
 - (want to share another myth… [message me](/contact/))
 
 Let’s quickly work through these myths.

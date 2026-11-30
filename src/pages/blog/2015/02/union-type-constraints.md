@@ -31,6 +31,7 @@ class ThirdType {
     }
 }
 ```
+
 Now we create a union type that includes the FirstType and SecondType classes, but not the ThirdType class.
 
 ```typescript

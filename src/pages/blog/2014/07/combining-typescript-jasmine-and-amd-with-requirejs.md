@@ -70,7 +70,9 @@ If you are using Jasmine (version 2.x) everything starts with *SpecRunner.html*.
 </body>
 </html>
 ```
+
 #
+
 As you can see, the Jasmine files (*jasmine.js*, *jasmine-html.js* and *boot.js*) are not loaded using AMD / RequireJS. The interesting bit of code is the final script tag, which points to RequireJS. The *data-main* attribute should be the name of your main specification file. In my case, *app.ts* contains the entry point for all of the specifications (although the specifications themselves are in other files, which *app.ts* includes).
 
 There is one small tweak to be made to the *boot.js* file, which is to comment out the following line:

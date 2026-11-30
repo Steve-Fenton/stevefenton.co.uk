@@ -46,6 +46,7 @@ Alternatively, you can set this flag on specific events, using the same `debug_m
     'debug_mode': true
   });
 ```
+
 ## Correlating the session
 
 Often, you need to pick your session out of several debug sessions that will appear on the DebugView page.

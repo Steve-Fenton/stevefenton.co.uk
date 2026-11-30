@@ -34,7 +34,7 @@ The result of this code example is an alert with the text “undefined”. This 
 
 There are two simple ways to preserve the class scope in this example – both use a simple arrow function.
 
-## Option 1: Change the event registration.
+## Option 1: Change the event registration
 
 By changing the event registration (by introducing an arrow function) we have preserved the scope of “this” in the event handled. Most importantly, the class has not changed – we didn’t need to touch it.
 
@@ -53,7 +53,7 @@ var example = new Example();
 window.setTimeout(() => example.showText(), 50);
 ```
 
-## Option 2: Change The Class.
+## Option 2: Change The Class
 
 This answer is also a valid way to preserve the scope – but if you can avoid it, you should (for the reasons mentioned above). You can see that we have used an arrow function on the class, instead of in the event registration.
 

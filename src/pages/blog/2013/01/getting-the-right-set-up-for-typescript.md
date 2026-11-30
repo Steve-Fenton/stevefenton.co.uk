@@ -11,7 +11,7 @@ tags:
     - TypeScript
 ---
 
-This is actually quite a rework of my original ideas, because I have worked with TypeScript for a long time now and can happily add the benefit of hindsight to my view of what makes a great TypeScript set up. This isn’t the one true way, but I have found that the following set up rocks the TypeScript…
+This is actually quite a rework of my original ideas, because I have worked with TypeScript for a long time now and can happily add the benefit of hindsight to my view of what makes a great TypeScript set up. This isn't the one true way, but I have found that the following set up rocks the TypeScript…
 
 Big shout out to [Mark Rendle](https://blog.rendle.io/), [Basarat Ali Syed](https://github.com/basarat) and [Ryan Cavanaugh](http://social.msdn.microsoft.com/profile/ryan%20%20cavanaugh/) for their input (directly and indirectly) – I really value what these people say about TypeScript.
 
@@ -19,9 +19,9 @@ So what is a good TypeScript set up…
 
 ## tsconfig.json
 
-The start of a good TypeScript setup is your `tsconfig.json`. This is how you set up all your compiler options in a way that is IDE-agnostic. If you are using Visual Studio, adding a `tsconfig.json` disables the “TypeScript” tab in project settings and allows people who aren’t using Visual Studio to run with the same settings as you. All the great IDEs and editors that support TypeScript also support this configuration file.
+The start of a good TypeScript setup is your `tsconfig.json`. This is how you set up all your compiler options in a way that is IDE-agnostic. If you are using Visual Studio, adding a `tsconfig.json` disables the "TypeScript" tab in project settings and allows people who aren't using Visual Studio to run with the same settings as you. All the great IDEs and editors that support TypeScript also support this configuration file.
 
-Here is an example file, the most important bit being `"strict": true`. Most questions that start with “why didn’t TypeScript detect…” are answered by “because you weren’t using the strict flag”.
+Here is an example file, the most important bit being `"strict": true`. Most questions that start with "why didn't TypeScript detect…" are answered by "because you weren't using the strict flag".
 
 ```json
 {
@@ -47,8 +47,8 @@ This is all actually pointless and I recommend modules for everything.
 
 > What if I want to flatten everything into a single file – do I have to use internal modules for this?
 
-Nope. You can use tools to flatten your modules into a bundled file. These days, though, [maybe you shouldn’t be bundling your JavaScript](/blog/2017/10/continuous-delivery-javascript-bundling/).
+Nope. You can use tools to flatten your modules into a bundled file. These days, though, [maybe you shouldn't be bundling your JavaScript](/blog/2017/10/continuous-delivery-javascript-bundling/).
 
 > Can I run my app everywhere if I use external modules?
 
-Yes. That’s one of the key benefits. You compile it with `--module` flags to target `commonjs` for NodeJS, `--module amd` for use with RequireJS, or `--module umd` for both. You can also use `system` modules. Easy!
+Yes. That's one of the key benefits. You compile it with `--module` flags to target `commonjs` for NodeJS, `--module amd` for use with RequireJS, or `--module umd` for both. You can also use `system` modules. Easy!

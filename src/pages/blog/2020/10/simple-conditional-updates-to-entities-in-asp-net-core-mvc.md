@@ -57,6 +57,7 @@ public class Entity
     }
 }
 ```
+
 In the full version, when I land in the `property.SetValue` condition, I also update some base class stuff as it’s a neat place to say “something really changed”. I also happen to do some other manipulations, such as sanitising user input. You might find this a useful place to do things like trimming user input, or running it through allow lists.
 
 If you don’t like inheriting from an `Entity` class you could delegate this off, or write an extension method, or whatever floats your boat.

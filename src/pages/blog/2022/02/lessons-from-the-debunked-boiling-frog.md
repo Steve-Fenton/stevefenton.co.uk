@@ -19,7 +19,7 @@ I hardly dare repeat it, but the idea is that if you put a frog in *boiling* wat
 Now, the original fable is bunk, and so are the variations. Let’s look at an actual study and then determine what we can still learn from the fable.
 
 > The ‘critical thermal maxima’ of many species of frogs have been determined by several investigators. In this procedure, the water in which a frog is submerged is heated gradually at about 2 degrees Fahrenheit per minute.
-> 
+>
 > As the temperature of the water is gradually increased, the frog will eventually become more and more active in attempts to escape the heated water. If the container size and opening allow the frog to jump out, it will do so. <cite> [Dr. Victor Hutchison](https://archive-srel.uga.edu/outreach/ecoviews/ecoview071223.htm)</cite>
 
 The *critical thermal maxima* is the point at which the animal becomes woozy, can’t move in an organised fashion, and is likely to die. It’s better not to imagine how you discover this temperature because it is done precisely how you’d think.

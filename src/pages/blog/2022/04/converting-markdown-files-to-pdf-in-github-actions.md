@@ -74,7 +74,7 @@ The next command combines several elements:
 - `for f in *.md` for each file with a “.md” extension
 - `do cat $f; echo; done` stitch them together with added line breaks (these line breaks are super important)
 - `|` pipe (send) the resulting blob of text into the next command
-- ` md-to-pdf --stylesheet "../theme/style.css"` convert that text into a pdf, using our stylesheet
+- `md-to-pdf --stylesheet "../theme/style.css"` convert that text into a pdf, using our stylesheet
 - `> ../_output/result.pdf` save the result in a PDF called “result.pdf” in the “\_output” folder
 
 Here it is as it will appear in the GitHub Action:

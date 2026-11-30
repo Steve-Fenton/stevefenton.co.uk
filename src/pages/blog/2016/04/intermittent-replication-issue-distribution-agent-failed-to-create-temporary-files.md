@@ -17,7 +17,7 @@ tags:
 
 This will seem like a strange issue, because everything will work perfectly well for a period of time – but then it will all go wrong and you’ll get an error such as:
 
-> Error messages: The distribution agent failed to create temporary files in ‘C:\\Program Files\\Microsoft SQL Server\\110\\COM’ directory. System returned errorcode 5. (Source: MSSQL\_REPL, Error number: MSSQL\_REPL21100) Get help: http://help/MSSQL\_REPL21100
+> Error messages: The distribution agent failed to create temporary files in ‘C:\\Program Files\\Microsoft SQL Server\\110\\COM’ directory. System returned errorcode 5. (Source: MSSQL\_REPL, Error number: MSSQL\_REPL21100) Get help: <http://help/MSSQL\_REPL21100>
 
 If you re-initialize the subscription, everything will work again and you’ll wonder what happened!
 

@@ -57,7 +57,7 @@ There is only one true type constraint in this program – the showName function
 
 > Only use type annotations to state a required type.
 
-## Do less!
+## Do less
 
 Our code now looks like this:
 

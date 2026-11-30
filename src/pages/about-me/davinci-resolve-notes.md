@@ -40,7 +40,6 @@ I seem to get away with a minimal toolset! It will likely expand over time.
 
 `D` toggles the selected track on or off
 
-
 ### Editing notes
 
 It seems most natural to truncate dead air at the point you're cutting to different video track.

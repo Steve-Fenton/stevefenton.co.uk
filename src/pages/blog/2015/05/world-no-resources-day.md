@@ -16,7 +16,7 @@ Today (1st May) is World No Resources Day, a day intended to promote humanity in
 
 On the [official World No Resources Day website](http://worldnoresourcesday.com/), the message is simple:
 
-> *“…please be careful not to use the word “resource” at work when referring to people. If you catch someone else doing this, please call them out.” – [WorldNoResourcesDay ](http://worldnoresourcesday.com/)(Neil Killick)*
+> *“…please be careful not to use the word “resource” at work when referring to people. If you catch someone else doing this, please call them out.” – [WorldNoResourcesDay](http://worldnoresourcesday.com/)(Neil Killick)*
 
 ## The Resource Mistake
 

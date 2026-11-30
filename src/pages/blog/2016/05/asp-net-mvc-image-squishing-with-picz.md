@@ -69,7 +69,7 @@ public class PiczController : Controller
 }
 ```
 
-## Use it!
+## Use it
 
 You can now make any image tag responsive by replacing:
 

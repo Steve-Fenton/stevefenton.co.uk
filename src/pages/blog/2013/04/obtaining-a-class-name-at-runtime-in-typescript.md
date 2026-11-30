@@ -64,4 +64,4 @@ alert(Describer.getName(x)); // Example
 alert(Describer.getName(y)); // AnotherClass
 ```
 
-If you are working with super-old browsers, you can use the describer class to get your types… but modern browsers support the constructor name mechansism, which is clearly simpler.
+If you are working with super-old browsers, you can use the describer class to get your types… but modern browsers support the constructor name mechanism, which is clearly simpler.

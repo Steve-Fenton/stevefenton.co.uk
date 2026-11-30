@@ -20,7 +20,7 @@ The rule links a criteria to a name, in the example below it will find requests 
 
 Here is the step-by-step version.
 
-You first create a rule to match a host name (all requests to www.example.com will match “rule-name-1”, which you might call “host-www-example-com” instead):
+You first create a rule to match a host name (all requests to <www.example.com> will match “rule-name-1”, which you might call “host-www-example-com” instead):
 
 ```
 csw-rule "rule-name-1" header "host" equals "WWW.EXAMPLE.COM" case-insensitive

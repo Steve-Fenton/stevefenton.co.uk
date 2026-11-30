@@ -17,7 +17,7 @@ So here is how you tackle writing complex TypeScript definitions using iterative
 
 ## Step 1 – Definitely Typed
 
-There is nothing worse than spending hours on something then discovering it has already been done. Many popular JavaScript tool-kits and frameworks already have definitions on Boris Yankov’s [Definitely Typed project](http://definitelytyped.org/). All of these existing definitions are just a simple NPM install away (you’ll find them in the @types organisation on NPM).
+There is nothing worse than spending hours on something then discovering it has already been done. Many popular JavaScript tool-kits and frameworks already have definitions on Boris Yankov's [Definitely Typed project](http://definitelytyped.org/). All of these existing definitions are just a simple NPM install away (you'll find them in the @types organisation on NPM).
 
 ## Step 2 – Var
 
@@ -27,18 +27,18 @@ Your first step with any definition is this:
 declare var amazingToolkit: any;
 ```
 
-This doesn’t give you any type checking, but it instantly lets you use it however you like. This is the universal sink unblocker of TypeScript. If you need to use some JavaScript and don’t have time to define it, this is where you start. You can back-fill the definition later on and the compiler will start to warn you if anything you are using doesn’t match up.
+This doesn't give you any type checking, but it instantly lets you use it however you like. This is the universal sink unblocker of TypeScript. If you need to use some JavaScript and don't have time to define it, this is where you start. You can back-fill the definition later on and the compiler will start to warn you if anything you are using doesn't match up.
 
 ## Step 3 – Options
 
-I normally recommend that you define the stuff you use first. The full definition for the JavaScript can wait in line behind the sub-set you need to use right now. So let’s imagine we have the following two calls in TypeScript that we want to add static typing to:
+I normally recommend that you define the stuff you use first. The full definition for the JavaScript can wait in line behind the sub-set you need to use right now. So let's imagine we have the following two calls in TypeScript that we want to add static typing to:
 
 ```typescript
 amazingToolkit.AmazingClass.amazingProperty = true;
 amazingToolkit.AmazingClass.run(1, 'Hello');
 ```
 
-There are a few options for specifying a definition. The first is to use the declare keyword. When you prefix a module or class with “declare”, you can put together the type information without any implementation, like this:
+There are a few options for specifying a definition. The first is to use the declare keyword. When you prefix a module or class with "declare", you can put together the type information without any implementation, like this:
 
 ```typescript
 declare module AmazingToolKit {
@@ -78,7 +78,7 @@ There are some interesting real-life cases where you need to create more complex
 
 ### Fluent
 
-You have some JavaScript that let’s you chain your calls…
+You have some JavaScript that let's you chain your calls…
 
 ```typescript
 amazing.up().down().left().right().right();
@@ -106,7 +106,7 @@ amazing.move(15, 23);
 amazing.move.up(23);
 ```
 
-You just need to create an interface for the “move” component (you can also do this in-line in the Amazing interface, but it is just not as readable), like this – note the anonymous function at the top of the interface, which is our “move(15, 23)” call…
+You just need to create an interface for the "move" component (you can also do this in-line in the Amazing interface, but it is just not as readable), like this – note the anonymous function at the top of the interface, which is our "move(15, 23)" call…
 
 ```typescript
 interface AmazingMove {
@@ -147,17 +147,17 @@ interface Amazing {
 declare var amazing: Amazing;
 ```
 
-This can be simplified by looking at the inner function definition “(x: string) : void;”, which is simple wrapped in curly braces “{ (x: string) : void; }” and then given the array literal tail “{ (x: string) : void; }\[\]”.
+This can be simplified by looking at the inner function definition "(x: string) : void;", which is simple wrapped in curly braces "{ (x: string) : void; }" and then given the array literal tail "{ (x: string) : void; }\[\]".
 
 ### Others
 
-If you have come across a tricky definition that you are proud to have solved, let me know and I’ll happily add it to the list along with full credit to you!
+If you have come across a tricky definition that you are proud to have solved, let me know and I'll happily add it to the list along with full credit to you!
 
 ## Step 5 – Do I Model Private Members?
 
-If the JavaScript library has “private” members, should you model them in your definition? There is a simple rule for this.
+If the JavaScript library has "private" members, should you model them in your definition? There is a simple rule for this.
 
-If the member is private thanks to a closure that hides it from the outside world, don’t add it to the definition. For example, the “update” function in the following code example:
+If the member is private thanks to a closure that hides it from the outside world, don't add it to the definition. For example, the "update" function in the following code example:
 
 ```typescript
 var Example = (function () {
@@ -175,7 +175,7 @@ var Example = (function () {
 })();
 ```
 
-If the member has been added to the prototype of the object, add it to the definition so you know not to create a member with the same name on a sub-class. For example, the “update” function in the following variation of the code example:
+If the member has been added to the prototype of the object, add it to the definition so you know not to create a member with the same name on a sub-class. For example, the "update" function in the following variation of the code example:
 
 ```typescript
 var Example = (function () {
@@ -195,4 +195,4 @@ var Example = (function () {
 
 ## Step 6 – Definitely Typed
 
-That feeling you get when you find a definition already written – you can cause that feeling for other people by submitting your definition to Boris Yankov’s [Definitely Typed GitHub project](https://github.com/borisyankov/DefinitelyTyped).
+That feeling you get when you find a definition already written – you can cause that feeling for other people by submitting your definition to Boris Yankov's [Definitely Typed GitHub project](https://github.com/borisyankov/DefinitelyTyped).

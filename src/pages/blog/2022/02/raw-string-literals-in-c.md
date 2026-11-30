@@ -44,6 +44,7 @@ At the time of writing, this is a preview feature. To try this out for yourself,
 ```xml
 <LangVersion>preview</LangVersion>
 ```
+
 While this is in preview, you shouldn’t use it for your day job. You can explore the feature in preparation for general and supported availability.
 
 I am using a “>” in the output examples to help visualise white-space treatment, as there are some features that allow you to control this.

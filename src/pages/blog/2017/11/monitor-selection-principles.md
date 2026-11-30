@@ -23,7 +23,7 @@ Here are the monitor selection principles, which will guide you to choose the ri
 
 1. Pick one metric that is a leading indicator of a fault
 2. Add a monitor with a reasonably sensitive alarm threshold
-3. Each time the alarm goes off decide whether you need to 
+3. Each time the alarm goes off decide whether you need to
     1. Take urgent action to resolve a fault, or
     2. Move the alarm threshold up to make the alarm less likely to sound
 

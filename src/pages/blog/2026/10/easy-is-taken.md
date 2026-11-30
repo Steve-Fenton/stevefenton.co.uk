@@ -49,7 +49,7 @@ No! I'm saying chuck it in the bin because it's too easy. If you can casually po
 
 The only exception to this is if you've imbued some deep skill, insight, or knowledge. You need to have some crucial insight, something that elevates what's produced from the text-equivalent of Excel's AVERAGE function into something that contains *real value*&trade;.
 
-And the kicker is that the thing you injected is probably the only part you need. Wrapping it in the silver foil of thousands of generated words mostly hides the cool bit you contributed. 
+And the kicker is that the thing you injected is probably the only part you need. Wrapping it in the silver foil of thousands of generated words mostly hides the cool bit you contributed.
 
 Why play hide and seek with your best thoughts?
 
@@ -91,7 +91,7 @@ That full AI mode in point (6) seems like a real loser to me. For example, if yo
 
 So we gotta go the hard way. Value is something we inject into the work. We can make that value land harder if we don't wrap it in silver-foil generated text, and not doing something at all is more efficient for everyone than opening up the LLM tap.
 
-If you only provide the polished nugget of pure <del>gold</del> copper, there's less chance you'll accidentally plagiarise someone, include embarrassing errors, or waste everyone else's time. 
+If you only provide the polished nugget of pure <del>gold</del> copper, there's less chance you'll accidentally plagiarise someone, include embarrassing errors, or waste everyone else's time.
 
 > It's not like the movies. They get 17 takes to get it right. We get one take. It lasts our whole lives. We mess it up and we're dead.
 >

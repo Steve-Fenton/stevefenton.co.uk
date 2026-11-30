@@ -25,6 +25,7 @@ Normal Fitnesse tests take a bunch of data and throw it a method you wrote – l
 |Hello      |World       |Hello World |
 |Steve      |Fenton      |Steve Fenton|
 ```
+
 In this example, all of the rows of data are run against the **Concatenate** method that can be found in the **AcceptanceTests.MyAcceptanceTests class**. The column in the data table titled “FirstString” (which can also be titled “First String” in Fitnesse) sets a public property named “FirstString” on the class. The same goes for “SecondString” and the third column (which ends in a ?) is the output we expect from the method call.
 
 Already, we can name our properties and methods in a way that makes sense to the Fitnesse test page if we keep in mind that they are public.

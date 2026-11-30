@@ -37,23 +37,23 @@ I am currently having issues with the NuGet Publish build step and wrote the fol
 ```powershell
 [CmdletBinding()]
 param(
-	[Parameter(Mandatory)][string] $SourceName,		# The name to be used to store credentials
-	[Parameter(Mandatory)][string] $FeedUrl,		# The full path to the NuGet feed
-	[Parameter(Mandatory)][string] $PackageName,    # The name of the package, excluding version, i.e. Namespace.ProjectName (will end up as Namespace.ProjectName.1.5.0.nupkg)
-	[Parameter(Mandatory)][string] $Username,       # The user name to access the private feed
-	[Parameter(Mandatory)][string] $Password        # The password to access the private feed
+ [Parameter(Mandatory)][string] $SourceName,  # The name to be used to store credentials
+ [Parameter(Mandatory)][string] $FeedUrl,  # The full path to the NuGet feed
+ [Parameter(Mandatory)][string] $PackageName,    # The name of the package, excluding version, i.e. Namespace.ProjectName (will end up as Namespace.ProjectName.1.5.0.nupkg)
+ [Parameter(Mandatory)][string] $Username,       # The user name to access the private feed
+ [Parameter(Mandatory)][string] $Password        # The password to access the private feed
 )
 
 $LocalPath = $ENV:BUILD_REPOSITORY_LOCALPATH
 $BuildNumber = $ENV:BUILD_BUILDNUMBER
 
 try {
-	Write-Output "Adding package Source"
-	$addSourceCommand = $LocalPath + "\nuget sources add -name """ + $SourceName + """ -source " + $FeedUrl + " -username """ + $Username + """ -password """ + $Password + """ "
-	$er = (Invoke-Expression -Command $addSourceCommand) 2>&1
+ Write-Output "Adding package Source"
+ $addSourceCommand = $LocalPath + "\nuget sources add -name """ + $SourceName + """ -source " + $FeedUrl + " -username """ + $Username + """ -password """ + $Password + """ "
+ $er = (Invoke-Expression -Command $addSourceCommand) 2>&1
 } catch {
-	$Error.Clear();
-	Write-Output "Skipping package source add"
+ $Error.Clear();
+ Write-Output "Skipping package source add"
 }
 
 # The path to the package

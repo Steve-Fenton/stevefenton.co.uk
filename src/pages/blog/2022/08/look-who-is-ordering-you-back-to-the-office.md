@@ -47,7 +47,7 @@ Office :abbr[≠]{title="does not equal"} Purpose
 
 ## Your best interest
 
-Do you know who can discover your best interests? You. Not Alan Sugar, who privately owns [Amsprop Estates Limited](https://www.amsprop.com/), a portfolio of "ultra-prime Central London and core City of London freehold properties", and not Malcolm Gladwell. 
+Do you know who can discover your best interests? You. Not Alan Sugar, who privately owns [Amsprop Estates Limited](https://www.amsprop.com/), a portfolio of "ultra-prime Central London and core City of London freehold properties", and not Malcolm Gladwell.
 
 Malcolm doesn't even know most of you.
 

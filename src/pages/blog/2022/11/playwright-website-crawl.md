@@ -60,11 +60,11 @@ Here's my psuedo code version of what I want to do.
 
 After this, things get recursive...
 
-4. Fetch the page
-5. Parse the HTML into an abstract syntax tree
-6. Grab a list of links and images
-7. Check all the images exist
-8. Repeat steps 4-8 for the newly discovered pages
+1. Fetch the page
+2. Parse the HTML into an abstract syntax tree
+3. Grab a list of links and images
+4. Check all the images exist
+5. Repeat steps 4-8 for the newly discovered pages
 
 The module needs to keep tabs on the queue of discovered items not yet looked at. It also need to keep tabs on everything it *has* crawled to avoid duplicating effort.
 

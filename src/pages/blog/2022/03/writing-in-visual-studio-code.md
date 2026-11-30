@@ -97,7 +97,7 @@ There are many situations where you "copy as markdown" from another tool and it 
 
 Similar to Markdownlint, the learn-markdown extension happens to have an automated fix that will replace smart quotes with simple quotes.
 
-If you copy content from other tools, this solves a _really_ common problem!
+If you copy content from other tools, this solves a *really* common problem!
 
 ## VSCode Speech
 

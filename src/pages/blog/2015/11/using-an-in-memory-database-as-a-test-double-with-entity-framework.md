@@ -33,6 +33,7 @@ So where do we start with swapping out the real database with an in memory datab
 ```
 PM> Install-Package Effort.EF6
 ```
+
 Start off by adding a constructor to your DbContext that will accept a DbConnection. If you are using an IoC container, you may need to decorate your parameterless constructor with the appropriate attribute to tell the framework to use it, rather than the "bastard injection" constructor. I have shown the Unity IoC attribute in the example below as Unity will always prefer to use the constructor with the most parameters if you don't specify your own preference.
 
 ```csharp

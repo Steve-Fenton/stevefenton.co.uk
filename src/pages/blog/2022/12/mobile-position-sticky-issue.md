@@ -17,7 +17,7 @@ tags:
     - CSS
 ---
 
-I found a strange CSS position sticky issue on mobile browsers when the address bar is removed. The removal of toolbars on mobile is a long-running fiasco, soon to be _solved_ by the addition of a new set of viewport units. However, let's look at the setup.
+I found a strange CSS position sticky issue on mobile browsers when the address bar is removed. The removal of toolbars on mobile is a long-running fiasco, soon to be *solved* by the addition of a new set of viewport units. However, let's look at the setup.
 
 1. There is an element near the footer
 2. It's a direct child of the `<body>` element

@@ -17,7 +17,7 @@ The purpose of the definition of done is to capture stuff that you would otherwi
 
 The stuff that people put on their premature definition of done falls into a few categories.
 
-## Duh!
+## Duh
 
 The first category is stuff that you would do even if it wasn’t written as acceptance criteria. Some of it is automatic and some of it is implicit – you don’t need it listed in your definition of done because you don’t need it listed as an acceptance criteria – because it will happen without being written at all.
 

@@ -75,6 +75,7 @@ Head to **Settings -> Masking** to change these settings.
 - Strict: masks all data
 - Balanced: only masks sensitive data
 - Relaxed: doesn't mask any text and should only be used on static sites with no forms or profiles
+
 :::
 
 Let's take a look at an example.
@@ -120,7 +121,7 @@ This may make less sense if I later redesign things. However, you can try out th
 
 This post is really about *using* the data you are collecting. Too many organisations collect the data but fail to take any meaningful action in response to it. However, you might want to know why I switched to Clarity rather than another tool.
 
-I'm a big privacy fan. I don't want to track _you_. I just want to make my website better. I have no plans to advertise to you or target you to "come back and finish reading my amazing article". I'd like to know what pages people look at, and I definitely want to know if my website is annoying people.
+I'm a big privacy fan. I don't want to track *you*. I just want to make my website better. I have no plans to advertise to you or target you to "come back and finish reading my amazing article". I'd like to know what pages people look at, and I definitely want to know if my website is annoying people.
 
 Clarity lets me respect user privacy while still getting information about my website.
 Here are some key points:

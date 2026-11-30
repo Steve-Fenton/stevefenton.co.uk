@@ -23,7 +23,6 @@ Free online:
 
 ## TypeScript for JavaScript Programmers
 
-
 :::figure{.inset-medium}
 :img{src="/img/2015/07/typescript.png" alt="TypeScript for JavaScript Programmers"}
 ::figcaption[TypeScript for JavaScript Programmers]

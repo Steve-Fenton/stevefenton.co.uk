@@ -25,6 +25,7 @@ Once you install the [REST Client Extension](https://marketplace.visualstudio.co
 ```
 GET https://www.example.com/ HTTP 1.1
 ```
+
 The extension will add a "Send Request" option above the request. When you click this, it will send the request and show you the response in another editor pane.
 
 :::figure{.inset}

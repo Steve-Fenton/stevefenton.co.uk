@@ -23,7 +23,7 @@ The idea behind an uptime checker is that it will visit your site frequently and
 
 There are two blips on there for June 7th and June 12th. Both were my fault!
 
-## More hole than boat!
+## More hole than boat
 
 The first problem with these uptime results is that there is *more hole than boat*. Basically, even if you check once per minute, you have data for about 1/120th of that minute (assuming you are happy to count the check as 500ms of uptime). Most people check less often than this:
 

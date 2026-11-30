@@ -19,13 +19,13 @@ Here is a quick set up guide for getting started with Fitnesse with a C# program
 
 ## Download Fitnesse
 
-You can grab Fitnesse from the [official Fitnesse website](http://fitnesse.org/FitNesseDownload). Pop the fitnesse-standalone.jar file on your test server in the folder you want to run from, then run the following command (in this case, I’m running it from C:\\Fitnesse).
+You can grab Fitnesse from the [official Fitnesse website](http://fitnesse.org/FitNesseDownload). Pop the fitnesse-standalone.jar file on your test server in the folder you want to run from, then run the following command (in this case, I'm running it from C:\\Fitnesse).
 
 ```powershell
 "C:\Program Files (x86)\Java\jre7\bin\java" -jar fitnesse-standalone.jar -p 8080
 ```
 
-I’m using port 8080 in this example because the default port (80) is already taken. When you run the command, you’ll get a little Fitnesse window that you need to leave open while you want to access the wiki.
+I'm using port 8080 in this example because the default port (80) is already taken. When you run the command, you'll get a little Fitnesse window that you need to leave open while you want to access the wiki.
 
 You can now browse to `http://localhost:8080` to see the default home page.
 
@@ -33,7 +33,7 @@ You can now browse to `http://localhost:8080` to see the default home page.
 
 You can grab FitSharp from the [FitSharp GitHub page](https://github.com/jediwhale/fitsharp/downloads). At the time of writing, FitSharp is targeting .NET 4 – so I downloaded the source and switched all the projects to 4.5 so it would be able to load all of my 4.5 assemblies.
 
-I placed all of my FitSharp dlls in `C:\Fitnesse\Fitsharp` so I wouldn’t lose them.
+I placed all of my FitSharp dlls in `C:\Fitnesse\Fitsharp` so I wouldn't lose them.
 
 ## Write Your C# Code
 
@@ -65,7 +65,7 @@ Build this project – the DLLs from your build will need to end up somewhere th
 
 If you go to `http://localhost:8080/MyAcceptanceTests` Fitnesse will create your new page for you to add tests to. In this page, you will need to add the following:
 
-```
+```text
 !contents -R2 -g -p -f -h
 !path C:\Source\AcceptanceTests\bin\Debug\AcceptanceTests.dll
 !define COMMAND_PATTERN {%m -r fitnesse.fitserver.FitServer %p}
@@ -75,13 +75,14 @@ If you go to `http://localhost:8080/MyAcceptanceTests` Fitnesse will create your
 |Hello      |World       |Hello World |
 |Steve      |Fenton      |Steve Fenton|
 ```
+
 The important bits here are…
 
 - path – where your .NET DLLs can be found
 - COMMAND\_PATTERN – this runs Fitnesse in .NET mode
 - TEST\_RUNNER – this is the path to the FitSharp runner
 
-You can now hit the “Test” button near the top right of the page to check your tests work.
+You can now hit the "Test" button near the top right of the page to check your tests work.
 
 If there is a problem, Fitnesse will give you a big red button that will show you the details of the error.
 

@@ -134,4 +134,3 @@ Please note that Pro TypeScript (Second Edition) is my prime book on the TypeScr
 The first edition of Pro TypeScript, which took eight months to write, replaced all of these mini-book projects for me. The second edition of Pro TypeScript (January 2018) contains so many updates I can't rightly recommend any of the older books.
 
 If you have any questions about my active titles, [please get in touch](/contact/).
-

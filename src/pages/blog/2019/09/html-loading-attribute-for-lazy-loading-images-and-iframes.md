@@ -69,6 +69,7 @@ There are plans for a lightweight browsing mode that will lazy load all the thin
 ```html
 <img src="eager.png" loading="eager" alt="An Awesome Image" width="500" height="400">
 ```
+
 ## HTML loading attribute best practices
 
 You should consider adding this attribute to your website. It’s going to make a significant user-visible positive impact in many, many cases.

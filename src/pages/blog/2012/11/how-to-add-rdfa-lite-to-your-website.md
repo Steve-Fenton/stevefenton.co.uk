@@ -66,7 +66,7 @@ And we're done. This example is hardly any different to the microdata example. O
 
 ## Additional notes
 
-Bear in mind that the types are case sensitive, so use "Book" not "book". You can check this by adding the vocab and typeof attributes and pasting them into a browser – in this case "http://schema.org/Book".
+Bear in mind that the types are case sensitive, so use "Book" not "book". You can check this by adding the vocab and typeof attributes and pasting them into a browser – in this case "<http://schema.org/Book>".
 
 You can [test your RDFa code on the RDFa](http://rdfa.info/play/) Playground to make sure it is valid and makes sense.
 

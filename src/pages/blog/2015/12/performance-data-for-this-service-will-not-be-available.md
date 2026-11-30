@@ -14,7 +14,7 @@ tags:
 Here is a pretty common piece of static interference you may find in your event log. It is commonly reported against the background intelligent transfer service:
 
 > Application/Microsoft-Windows-Perflib
-> 
+>
 > The Open Procedure for service “BITS” in DLL “C:\Windows\System32\bitsperf.dll” failed. Performance data for this service will not be available. The first four bytes (DWORD) of the Data section contains the error code.
 
 You can remove this noise from your logs by switching off performance counters for BITS (only a problem if you are genuinely interested in them!)

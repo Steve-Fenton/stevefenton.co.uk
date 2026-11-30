@@ -16,7 +16,7 @@ tags:
 
 This thought is the product of many years of experience with different code-free solutions to problems usually solved with programming. I thought it might end up being an anti-codeless rant when the thought first occurred to me, but it is actually an argument in favour of *design* rather than against *code-free* systems. Hence the change of title to “codeless does not equal designless”. And yes, I know that *designless* isn’t a word.
 
-The sharp edge of my argument is that any _designless_ system will hobble your organisation, so you have to make sure you have no designless system, whether it has code or not.
+The sharp edge of my argument is that any *designless* system will hobble your organisation, so you have to make sure you have no designless system, whether it has code or not.
 
 When you opt for a codeless system, you are responsible for ensuring that the people who create it can do so with adequate design quality.
 
