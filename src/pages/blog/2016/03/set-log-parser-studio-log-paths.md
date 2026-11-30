@@ -14,11 +14,11 @@ tags:
     - Logs
 ---
 
-Log parser studio has a handy UI for adding log file paths, but if you have a shared hosting server with loads of IIS sites, each logging to a different directory – you’ll want to automate the list of log file paths.
+Log parser studio has a handy UI for adding log file paths, but if you have a shared hosting server with loads of IIS sites, each logging to a different directory – you'll want to automate the list of log file paths.
 
 Go and find the file named `LPSFolders.tmp`, usually found in:
 
-```
+```bash
 C:\\Users\\USER-NAME\\AppData\\Roaming\\ExLPT\\Log Parser Studio\\
 ```
 
@@ -171,4 +171,4 @@ All you need to do is add an `LPLogFile` for each folder… I generated the list
 </ArrayOfLPLogFile>
 ```
 
-Save this file and re-start Log Parser Studio and you’ll see that your log file paths now contain all of the folders you added.
+Save this file and re-start Log Parser Studio and you'll see that your log file paths now contain all of the folders you added.

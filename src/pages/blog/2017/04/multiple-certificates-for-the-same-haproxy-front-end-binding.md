@@ -21,7 +21,7 @@ For this reason, we wanted to split into multiple smaller certificates.
 
 Our configuration before the change:
 
-```
+```text
 frontend fe-example
     mode http
     bind *:80
@@ -30,7 +30,7 @@ frontend fe-example
 
 Our configuration after the change (note the additional `crt` keyword before the second certificate path).
 
-```
+```text
 frontend fe-example
     mode http
     bind *:80

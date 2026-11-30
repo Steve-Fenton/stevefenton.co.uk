@@ -15,7 +15,7 @@ description: Resolve "ESM module loader is experimental" warnings in Node.js by 
 
 If you fire up a new TypeScript app and whack it into Node, you might come across the following error about *The ESM Module Loader is Experimental*.
 
-```
+```bash
 (dev) root@dev:~$ node --experimental-modules run.ts
 (node:11333) ExperimentalWarning: The ESM module loader is experimental.
 (node:11333) Warning: To load an ES module, set "type": "module" in the package.json or use the .mjs extension.

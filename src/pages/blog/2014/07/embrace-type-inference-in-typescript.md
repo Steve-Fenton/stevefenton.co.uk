@@ -93,7 +93,7 @@ Open the project properties, select “TypeScript Build” and un-tick the box t
 
 If you aren’t using Visual Studio, it is just a case of passing the following flag to the compiler:
 
-```
+```bash
 --noImplicitAny
 ```
 

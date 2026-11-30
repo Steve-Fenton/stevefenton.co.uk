@@ -39,6 +39,6 @@ You'll get a message containing a link that you need to copy and keep somewhere 
 
 > Copy the URL below to share  
 > You are only sharing the goal configuration. No traffic data is being shared.  
-> \[[Link](https://analytics.google.com/analytics/web/template?uid=1rzch8lETnCeo7SQNairCQ)\]
+> \[[Goal template link](https://analytics.google.com/analytics/web/template?uid=1rzch8lETnCeo7SQNairCQ)\]
 
 Anyone using the link can choose which goals to import, and which "slot" to import them to.

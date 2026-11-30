@@ -26,7 +26,7 @@ When you want a bit more help than raw data, these are the best browser extensio
 
 The [Google Analytics Debugger](https://chrome.google.com/webstore/detail/google-analytics-debugger/jnkmfdileelhofjcijamephohjechhna), when switched on, floods your browser console with useful information about what is being tracked. You'll know it's working when you see the ASCI-Art headings in your Console.
 
-```
+```text
                          _                          _       _   _
                         | |                        | |     | | (_)
   __ _  ___   ___   __ _| | ___    __ _ _ __   __ _| |_   _| |_ _  ___ ___

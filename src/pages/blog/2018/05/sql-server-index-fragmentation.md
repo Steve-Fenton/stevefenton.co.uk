@@ -122,7 +122,7 @@ DEALLOCATE TableCursor
 
 Before running the script to fix fragmentation:
 
-```
+```text
 Index Fragmentation
 Average 16.48567749
 Max     99.99346917
@@ -135,7 +135,7 @@ Free Size   30.43657227
 
 After running the script to fix fragmentation:
 
-```
+```text
 Index Fragmentation
 Average 4.67736307       (-11.80831442)
 Max     91.32310642      (-8.67036275)

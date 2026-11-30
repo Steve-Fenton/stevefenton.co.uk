@@ -24,7 +24,7 @@ So here is how you fix it. This is the long version, so everything will become c
 
 If you visit the stuck deployment in the Octopus Web Portal you will see you have an address such as:
 
-```
+```text
 https://octoserver/app#/projects/Projects-1/releases/1.2.3.4/deployments/Deployments-2000
 ```
 

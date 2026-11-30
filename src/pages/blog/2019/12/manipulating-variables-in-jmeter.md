@@ -20,7 +20,7 @@ In all of these cases, your existing knowledge of JavaScript can come to the res
 
 Wherever you were about to use a raw variable, such as `${Example}` you can wrap it with a call to the JavaScript processor…
 
-```
+```text
 ${__javaScript("${Example}".trim())}
 ```
 
@@ -28,6 +28,6 @@ The important thing to remember is that the `${__javaScript( )}` will let you dr
 
 You can also store back the result into a different variable, as this example shows – it adds together two variables, trims the string, and stores it in `NewVariableName`.
 
-```
+```text
 ${__javaScript("${Prefix} ${SomeValue}".trim(), NewVariableName)}
 ```

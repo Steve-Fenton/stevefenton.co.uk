@@ -27,7 +27,7 @@ Now add a filter to exclude URLs from third parties – because you don’t want
 
 To do this, set the URLs Must Match field to:
 
-```
+```regex
 ^((?!google|someone-else|some-other-third-party).)*$
 ```
 

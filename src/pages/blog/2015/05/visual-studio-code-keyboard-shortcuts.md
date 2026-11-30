@@ -18,7 +18,7 @@ You can create a keybindings.json to store overrides. This file must be placed i
 
 A typical path would be something like this:
 
-```
+```text
 c:\Users\YourName\AppData\Roaming\Code\User
 ```
 

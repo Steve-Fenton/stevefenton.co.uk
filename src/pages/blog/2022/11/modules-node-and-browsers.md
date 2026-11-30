@@ -47,7 +47,7 @@ When I consume this NPM package from a TypeScript app, all the type information 
 
 Here's the full command using `npx`:
 
-```
+```bash
 npx tsc index.mjs --allowJs --declaration --emitDeclarationOnly
 ```
 

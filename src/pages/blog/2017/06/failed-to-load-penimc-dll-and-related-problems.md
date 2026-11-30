@@ -16,7 +16,7 @@ Following on from a series of recent Windows Updates, a couple of our servers ha
 
 The details of the Server Manager error were in the event log:
 
-```
+```text
 Application: ServerManager.exe
 Framework Version: v4.0.30319
 Description: The process was terminated due to an unhandled exception.

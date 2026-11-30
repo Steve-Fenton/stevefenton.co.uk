@@ -54,7 +54,7 @@ check(un, 'undefined');
 
 … and then the output!
 
-```
+```text
 Number 0 (!x)
 
 Empty string '' (!x)

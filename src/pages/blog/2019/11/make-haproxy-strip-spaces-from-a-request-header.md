@@ -16,7 +16,7 @@ There is some shared code out in the wild that browser extensions are using to m
 
 The issue is with the following request header, which you might see in your logs as `Referer: http://+www.example.com`:
 
-```
+```text
 Referer: http:// www.example.com
 ```
 
@@ -26,7 +26,7 @@ That space between the scheme and host name causes the problem.
 
 The following rule goes in your HAProxy backend, and replaces the Referer header with the same values stripped of spaces.
 
-```
+```text
 http-request set-header Referer %[req.hdr(Referer),regsub(' ','',g)]
 ```
 

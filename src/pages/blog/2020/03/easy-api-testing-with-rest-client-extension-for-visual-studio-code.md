@@ -22,7 +22,7 @@ Visual Studio Code is becoming my go-to tool for automating stuff. It's lightwei
 
 Once you install the [REST Client Extension](https://marketplace.visualstudio.com/items?itemName=humao.rest-client), you just open a file (you can call it `sample.http`) and type a simple request:
 
-```
+```http
 GET https://www.example.com/ HTTP 1.1
 ```
 
@@ -46,7 +46,7 @@ Finally, you can chain requests by separating them with `###`.
 
 Let's put it all together in order to get an auth token from an API and use it to query some values.
 
-```
+```http
 @user = SuperTed
 @password = SecretMagicWord
 @pageSize = 10

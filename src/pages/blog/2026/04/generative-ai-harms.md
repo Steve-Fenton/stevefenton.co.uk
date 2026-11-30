@@ -104,12 +104,12 @@ The **application** is the responsibility of the motorist. They must choose to t
 
 The **outcome** is collectively owned. This is a process whereby we discover harms and seek their resolution. This will often bring an individual with little power up against a larger more powerful entity. Unanticipated harms often require city or state intervention to ensure a resolution, such as the introduction of pedestrianized high streets, or the ban on lead-based petroleum.
 
-| Responsibility | Manufacturers | Motorists | Society |
-| -------------- | ------------- | --------- | ------- |
-| Source         | ✅             |           |         |
-| Preparation    | ✅             |           |         |
-| Application    |               | ✅         | ✅       |
-| Outcome        | ✅             | ✅         |         |
+| Responsibility | Manufacturers | Motorists | Society  |
+| -------------- | ------------- | --------- | -------- |
+| Source         | &#x2705;      |           |          |
+| Preparation    | &#x2705;      |           |          |
+| Application    |               | &#x2705;  | &#x2705; |
+| Outcome        | &#x2705;      | &#x2705;  |          |
 
 ### Removal of harm enables participation
 
@@ -129,10 +129,10 @@ My gut feeling is that generative AI has utility if the harms were to be removed
 
 | Responsibility | Model providers | Model users | Consumers |
 | -------------- | --------------- | ----------- | --------- |
-| Source         | ✅               |             |           |
-| Preparation    | ✅               |             |           |
-| Application    |                 | ✅           | ✅         |
-| Outcome        | ✅               | ✅           |           |
+| Source         | &#x2705;        |             |           |
+| Preparation    | &#x2705;        |             |           |
+| Application    |                 | &#x2705;    | &#x2705;  |
+| Outcome        | &#x2705;        | &#x2705;    |           |
 
 **Source**: Where does the data come from? Does it contain bias or inaccuracy? Do we have permission to use the data?
 

@@ -17,7 +17,7 @@ Percentages can be absolutely brilliant. They can remove a ton of distractions a
 
 Sometimes, though, you need to be careful with the percentage. It can make huge numbers sound insignificant.
 
-For example, only 2% of web users in the US have JavaScript disabled or unavailable. With a number as low as 2% you'd be tempted to say "screw you non-JavaScript users!". The problem is, you are sticking your fingers up at [2,161,936](#f_numbers) potential visitors / customers. How do you feel about making a website that can't be viewed by well over two-million people from one country?
+For example, only 2% of web users in the US have JavaScript disabled or unavailable. With a number as low as 2% you'd be tempted to say "screw you non-JavaScript users!". The problem is, you are sticking your fingers up at [2,161,936](#note-on-numbers) potential visitors / customers. How do you feel about making a website that can't be viewed by well over two-million people from one country?
 
 Sometimes you need to get back to the real numbers to really understand a problem.
 

@@ -54,7 +54,7 @@ export default {
 
 Also for the first time, I needed to write a tricky script for my `npm run test`, which asks Jest to use experimental modules:
 
-```
+```bash
 node --experimental-vm-modules node_modules/jest/bin/jest.js --collectCoverage
 ```
 

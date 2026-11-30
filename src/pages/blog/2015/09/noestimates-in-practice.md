@@ -57,7 +57,7 @@ Because the health of your relationships and your organisation is so important, 
 
 There are no healthy absolutes. Don't make me repeat the fader metaphor.
 
-## Estimates
+## Estimating well
 
 If you decide an estimate is the answer, then remember to do it right. If you are giving out off-the-cuff single-point estimates based solely on judgement, you're doing it wrong. There are lots of different methods for estimation that are more or less appropriate at different times. On top of this, there are a whole bunch of factors that you might want to check in with to ensure you haven't missed something.
 

@@ -21,13 +21,13 @@ You will find the settings on the flags page, which has a slightly different add
 
 Chrome
 
-```
+```text
 chrome://flags/#overscroll-history-navigation
 ```
 
 Edge
 
-```
+```text
 edge://flags/#overscroll-history-navigation
 ```
 

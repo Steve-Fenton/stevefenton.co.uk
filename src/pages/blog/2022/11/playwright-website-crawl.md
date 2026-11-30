@@ -212,7 +212,7 @@ function findUris(options = {}) {
 
 I left all the logging in this example as it's reassuring to see a list of URIs that were crawled as part of the test. The output looks like this:
 
-```
+```text
 http://127.0.0.1:3000/
 http://127.0.0.1:3000/i/x/astro-lighthouse.png
 http://127.0.0.1:3000/i/400/astro-lighthouse.webp

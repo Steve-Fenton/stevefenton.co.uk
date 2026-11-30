@@ -18,7 +18,7 @@ You can specify other attributes if you would like to get a list of elements gro
 
 This output is from a query using ‘fontWeight’ – the script has found both ‘100’ and ‘400’ in use in calculated styles:
 
-```
+```text
 08:42:32.443 100 : #LI(16),#myElem3,#BUTTON(18),#SPAN(20),#myElem4,#LI(22),#BUTTON(24)...
 08:42:32.445 400 : #myElem1,#myElem2,#SPAN(5),#SPAN(244),#SPAN(249),#SPAN(255),#sm-14882713376453093-73,#SPAN(262),#SPAN(263)...
 ```

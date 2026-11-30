@@ -19,7 +19,7 @@ Most of the advice for fixing this is based on the assumption that the views are
 
 The issue is likely to be a bad component model cache. You can resolve it by deleting the cache files located in:
 
-```
+```text
 C:\Users\your.name.here\AppData\Local\Microsoft\VisualStudio\14.0\ComponentModelCache
 ```
 

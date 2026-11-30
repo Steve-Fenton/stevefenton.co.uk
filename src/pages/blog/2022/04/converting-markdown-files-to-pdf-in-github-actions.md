@@ -26,7 +26,7 @@ One or two actions exist in the marketplace for this, but I didn’t find any ha
 
 The setup for this example is shown below (this is the result of a `tree /F` command):
 
-```
+```text
 ├───.github
 │   └───workflows
 │           test.yaml

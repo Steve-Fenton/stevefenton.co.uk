@@ -173,7 +173,7 @@ end
 Liquid::Template.register_filter(Jekyll::Language)
 ```
 
-**Usage**
+### Usage
 
 ```html
 <a href="#site-nav">{{ 'skiplinks' | t: 'skip_to_navigation' }}</a>

@@ -41,7 +41,7 @@ The feature also lets you sub-select across multiple vertical containers, with o
 
 The clipboard from this screenshot has been “emptied” below so you can see the result.
 
-```
+```text
 CHECK THIS BEFORE YOU BUY A SUBSCRIPTION  
 Posted in: Opinion – Everything is becoming a subscription these days. The combination of convenient smaller regular payments for customers, and a recurring revenue-base for the provider means this model feels like the magic formula all around. Whether it’s kitchen appliances from AO, razors from Harry’s, food from Hello Fresh, or a car from Cazoo – you can enjoy \[…\]  
 Pie Charts  

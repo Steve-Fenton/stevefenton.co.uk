@@ -39,6 +39,8 @@ The second edition can be found under ISBN 978-1-4842-3249-1 for the ebook and I
 
 > I highly recommend this book if you want to explore TypeScript or need a TypeScript reference. (Amazon Customer)
 
+<!-- -->
+
 > I really like this book. The examples are clear and written well. Highly recommend reading this book to get a soild understanding of TypeScript before moving into Angular development. (Amazon Customer)
 
 ## Praise for the First Edition

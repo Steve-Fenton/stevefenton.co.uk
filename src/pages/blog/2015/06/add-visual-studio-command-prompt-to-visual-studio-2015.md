@@ -16,12 +16,12 @@ If you need to add Visual Studio Command Prompt (essentially just a command wind
 
 Enter the following information into the new tool screen:
 
-| Field              | Value                                                                                 |
-|--------------------|---------------------------------------------------------------------------------------|
-| Title              | VS Command Prompt                                                                     |
-| Command:           | C:\\Windows\\System32\\cmd.exe                                                        |
+| Field              | Value                                                                                     |
+|--------------------|-------------------------------------------------------------------------------------------|
+| Title              | VS Command Prompt                                                                         |
+| Command:           | C:\\Windows\\System32\\cmd.exe                                                            |
 | Arguments:         | ```/k "C:\Program Files (x86)\Microsoft Visual Studio 14.0\Common7\Tools\VsDevCmd.bat"``` |
-| Initial Directory: | $(SolutionDir)                                                                        |
+| Initial Directory: | $(SolutionDir)                                                                            |
 
 Save your changes (and re-order your tools to suit your preferences). The “VS Command Prompt” will now be available in:
 

@@ -35,7 +35,7 @@ The first is just the ability to minus a simple number off a date, which automat
 
 Cell A3 contains the date for the number of cases, cell B1 contains the number of days I want to remove. Using the `$` just means when I copy this formula down the column, the "A3" will automatically update to A4, A5, A6, and so on – but the $B$1 remains "B1".
 
-```
+```text
 =A3-$B$1
 ```
 
@@ -43,7 +43,7 @@ The second is the awesome VLOOKUP, which allows me to take this calculated date 
 
 So, for example I'm looking for admissions using:
 
-```
+```text
 =VLOOKUP(B3,admissions!A:B,2,FALSE)
 ```
 

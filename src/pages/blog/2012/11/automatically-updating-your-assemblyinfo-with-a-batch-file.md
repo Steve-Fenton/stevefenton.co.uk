@@ -26,7 +26,7 @@ I am using Visual Studio 2012 and TFS 2012, but things should be similar in Visu
 
 Lastly, although my examples do some specific things, please generalise them and adapt them to your specific scenario. Use your own agreen build number formats and decide what properties belong in the shared files.
 
-## Build Number Format
+## Build number format
 
 The default build number format is:
 
@@ -47,7 +47,7 @@ This results in "ProjectName-1.0.0.0". When we come to use this build number, we
 - `\*.\*.1.\*` is a patch
 - `\*.\*.\*.243` is an automatic number that increases with each build
 
-## Batch File
+## Batch file
 
 The batch file replaces the entire contents of the shared Assembly Info file every time the build runs. It also deals with source control. Whether you need to version this shared file will depend on your individual and unique situation. Generally speaking it is better if you don't have to version it, but in my specific case, there was a need for developers to pull the latest and create DLLs that were the correct version to drop onto their test environments, so it was easier if they didn't have to check and edit this file manually.
 
@@ -80,13 +80,13 @@ echo [assembly: AssemblyFileVersion("%version%")] >> %outfile%
 
 You can remove the three lines containing the text "%tfstool%" if you don't want to version the file. Here is a breakdown of what the file does.
 
-**Check Out File**
+### Check out file
 
 ```powershell
 %tfstool% checkout %outfile%
 ```
 
-**Make File Writable**
+### Make file writable
 
 If you aren't checking out the file, you'll need to make it writable.
 
@@ -94,7 +94,7 @@ If you aren't checking out the file, you'll need to make it writable.
 attrib -r %outfile%
 ```
 
-**Echo File Contents**
+### Echo file contents
 
 The batch file uses `>` to write over a file and `>>` to append to a file.
 
@@ -102,7 +102,7 @@ The batch file uses `>` to write over a file and `>>` to append to a file.
 echo Some line >> %outfile%
 ```
 
-**Check In File**
+### Check in file
 
 On check-in, we specify the exact file to check in, add a comment that prevents CI builds from being triggered and ask for no prompts.
 
@@ -110,13 +110,13 @@ On check-in, we specify the exact file to check in, add a comment that prevents 
 %tfstool% checkin %outfile% /comment:"***NO_CI*** Assembly Info Increment" /noprompt
 ```
 
-## InvokeProcess Task
+## InvokeProcess task
 
 To make the magic happen, we need to call the batch file from the build definition. TFS has an InvokeProcess task that is ideal for this. You'll need to open up the build process definition XAML file to do this. I added the InvokeProcess activity in the "Run On Agent" step that you'll find in the default template, just after "Initialize Workspace" activity.
 
 You'll need to set a couple of properties on the InvokeProcess task.
 
-**Arguments**
+### Arguments
 
 The arguments property contains the string that you would pass in the command line to call the batch file. We create the string using some TFS built-in properties that tell us where the build directory is and to remove the project name from the version number.
 
@@ -124,7 +124,7 @@ The arguments property contains the string that you would pass in the command li
 LabelName.Replace("ProjectName-", "") + " " + SourcesDirectory + "\Main\Source\AssemblyInfoShared.cs"
 ```
 
-**FileName**
+### FileName
 
 Again we use the TFS properties to get the build directory so we can pass in the full path to the shared Assembly Info file.
 

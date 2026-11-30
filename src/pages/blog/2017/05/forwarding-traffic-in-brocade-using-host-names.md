@@ -22,13 +22,13 @@ Here is the step-by-step version.
 
 You first create a rule to match a host name (all requests to <www.example.com> will match “rule-name-1”, which you might call “host-www-example-com” instead):
 
-```
+```text
 csw-rule "rule-name-1" header "host" equals "WWW.EXAMPLE.COM" case-insensitive
 ```
 
 Then you create a policy for forward matching requests to a server id (if the request matches the rule named “rule-name-1” forward the request to server id 2):
 
-```
+```text
 csw-policy "policy-name" case-insensitive
 match "rule-name-1" forward 2
 default forward 1
@@ -36,7 +36,7 @@ default forward 1
 
 The server id is specified against the real server configuration, and identifies a port on a server:
 
-```
+```text
 server real server-name-1 192.0.2.4
 port 80 server-id 2
 ```

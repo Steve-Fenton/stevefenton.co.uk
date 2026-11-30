@@ -108,7 +108,7 @@ This isn't a *problem* (the website works, and they achieve their goal), but it 
 
 The specific fix I implemented was to provide a shortcut for copying an entire block of code. Rather than an image, here's a working example:
 
-```
+```text
 You can copy all this mess
 Using just one icon press
 Go top-right for clipboard fun

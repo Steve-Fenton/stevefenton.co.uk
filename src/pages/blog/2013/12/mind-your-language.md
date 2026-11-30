@@ -25,6 +25,6 @@ So whatever domain you are working within, discovering and understanding the not
 
 ## References
 
-[Toward a Theory of Instruction](https://www.amazon.co.uk/Toward-Theory-Instruction-Belknap-Press/dp/0674897013) – Jerome S Bruner (1966)
+<span id="ref1"></span>[Toward a Theory of Instruction](https://www.amazon.co.uk/Toward-Theory-Instruction-Belknap-Press/dp/0674897013) – Jerome S Bruner (1966)
 
-[The Magical Number Sever, Plus or Minus Two](http://www.psych.utoronto.ca/users/peterson/psy430s2001/Miller%20GA%20Magical%20Seven%20Psych%20Review%201955.pdf) – George A Miller (1955)
+<span id="ref2"></span>[The Magical Number Sever, Plus or Minus Two](http://www.psych.utoronto.ca/users/peterson/psy430s2001/Miller%20GA%20Magical%20Seven%20Psych%20Review%201955.pdf) – George A Miller (1955)

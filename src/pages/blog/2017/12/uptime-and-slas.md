@@ -56,7 +56,7 @@ This is even harder when you consider that your application may be made up of mu
 
 For example, if you have 99% uptime on each of these three services, your uptime overall is 97%. To achieve 99% overall, each service would need 99.9% uptime (following the all-nine pattern, the exact figure is closer to 99.7%).
 
-```
+```text
 99% x 99% x 99% = 97%
 
 99.9% x 99.9% x 99.9% = 99.7%

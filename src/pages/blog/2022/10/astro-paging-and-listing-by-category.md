@@ -31,7 +31,7 @@ Let’s call our collection “articles” for these examples. You don’t want 
 
 You can create pages that will be found at the following addresses:
 
-```
+```text
 /pages/articles/1/
 /pages/articles/2/
 /pages/articles/3/
@@ -45,7 +45,7 @@ A more complex example would be to have paged lists *per category*. That is poss
 
 For our paged list by category, we’ll add another file within `/pages/`articles/`, but this time we'll use folders and file names to create`category/[category]/[page].astro`. The idea is to generate addresses for each category:
 
-```
+```text
 /blog/category/typescript/1/
 /blog/category/typescript/2/
 

@@ -23,7 +23,7 @@ The section element works in two ways. You can use it group things together and 
 
 Imagine a page full of reviews. You might use section elements to group the "music" reviews together and the "film" reviews together. Each section would have multiple reviews. This is an example of grouping many things using a section.
 
-```
+```text
 - section (Music reviews) 
     - article (Troublegum review)
     - article (Infernal Love review)
@@ -36,7 +36,7 @@ Imagine a page full of reviews. You might use section elements to group the "mus
 
 The flip-side use of a section would be to divide a single article into several chapters.
 
-```
+```text
 - article (Academic Brilliance) 
     - section (Introduction)
     - section (Chapter 1 – brilliant stuff)
@@ -54,7 +54,7 @@ Part of understanding how to use these elements to ignore the word "article" and
 
 So here is an example HTML5 page outline…
 
-```
+```text
 - body 
     - header
     - nav

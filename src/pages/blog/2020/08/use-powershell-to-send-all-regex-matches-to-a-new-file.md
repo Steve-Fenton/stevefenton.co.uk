@@ -50,7 +50,7 @@ The regex happens to be looking for a particular pattern I’m interested in –
 
 This is a brief example of input and output.
 
-*Input*
+### Input
 
 ```html
 <div class="checkbox_block">
@@ -71,9 +71,9 @@ This is a brief example of input and output.
 </div>
 ```
 
-*Output*
+### Output
 
-```
+```text
 KT-2002
 AR-9999
 ```

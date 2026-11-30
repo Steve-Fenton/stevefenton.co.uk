@@ -17,7 +17,7 @@ So Step 1 is “delete the .suo file” found here: `solution directory/.vs/name
 
 Step 2 is to open up your solution file in a text editor.
 
-```
+```text
 Project("{GUID}") = "ProjectNameA", "ProjectNameA\ProjectNameA.csproj", "{ANOTHER-GUID}"
 EndProject
 Project("{GUID}") = "ProjectNameB", "ProjectNameB\ProjectNameB.csproj", "{ANOTHER-GUID}"
@@ -30,7 +30,7 @@ You’ll see lots of information in here, but you are specifically interested in
 
 Let’s assume that ProjectNameB is actually our UI and everything else is a class library. This is a safe bet to use as a whole team default start-up project. All we need to do is move it up the list so it appears first in the solution file… like this:
 
-```
+```text
 Project("{GUID}") = "ProjectNameB", "ProjectNameB\ProjectNameB.csproj", "{ANOTHER-GUID}"
 EndProject
 Project("{GUID}") = "ProjectNameA", "ProjectNameA\ProjectNameA.csproj", "{ANOTHER-GUID}"

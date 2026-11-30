@@ -41,13 +41,13 @@ Or, using the expression editor, enter `(http.request.uri.path contains "xmlrpc.
 
 Hit “DEPLOY” to set your rule live and then test it using the following:
 
-```
+```text
 <yourwebsite>/xmlrpc.php
 ```
 
 and
 
-```
+```text
 <yourwebsite>//xmlrpc.php
 ```
 

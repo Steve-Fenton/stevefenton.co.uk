@@ -11,7 +11,7 @@ tags:
     - Cranked
 ---
 
-*Archived from the Cranked Alliance website*
+*Archived from the Cranked Alliance website.*
 
 In Cranked we have just two roles, *Business* and *Technical*. Compared to some other software development methods, this is a very small number.
 

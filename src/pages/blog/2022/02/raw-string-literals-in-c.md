@@ -31,7 +31,7 @@ Console.WriteLine(example);
 
 The output for this program is:
 
-```
+```text
 >
 >    This is an "example" of a multi-line string, but I still have to escape all the "quotes".
 >
@@ -61,7 +61,7 @@ string example = """
 
 We still get the same output, but we don’t need to escape anything, *and it has no leading or trailing line breaks*.
 
-```
+```text
 >    This is an "example" of a raw literal string, and I don't have to escape all the "quotes".
 ```
 
@@ -85,7 +85,7 @@ string example = """
 
 Our output now has no extraneous indentation.
 
-```
+```text
 >This is an "example" of a raw literal string, and I don't have to escape all the "quotes".
 ```
 
@@ -111,7 +111,7 @@ string example = """
 
 All the meaningful indentation remains, but the additional four spaces (in this case) have been removed.
 
-```
+```text
 >step "Greetings World" {
 >    script_action {
 >        channels = ["Release", "Beta"]
@@ -148,7 +148,7 @@ string example = $"""
 
 As you expect, this outputs:
 
-```
+```text
 >This is an "example" of a raw literal string with a token: (my value), and I don't have to escape all the "quotes".
 ```
 

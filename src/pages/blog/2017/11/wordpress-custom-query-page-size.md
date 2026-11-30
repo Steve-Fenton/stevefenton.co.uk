@@ -37,7 +37,7 @@ This may appear to work, especially if you aren’t testing your edges. The prob
 
 An example is needed, here is an example with 12 posts.
 
-```
+```text
 posts = 12
 default page size = 5
 custom page size = 3

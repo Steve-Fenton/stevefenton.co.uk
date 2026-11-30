@@ -56,7 +56,7 @@ Let’s start by recreating the error people have been reporting. Let’s switch
 
 Immediately, TypeScript warns us that the argument of type ‘Error’ isn’t either a ‘string’ or a ‘PromiseLike<string>‘. Or in exact terms…</string>
 
-```
+```text
 Argument of type 'Error' is not assignable to parameter of type 'string | PromiseLike<string>'.
   Type 'Error' is not assignable to type 'PromiseLike<string>'.
     Property 'then' is missing in type 'Error'.

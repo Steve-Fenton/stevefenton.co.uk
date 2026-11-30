@@ -17,7 +17,7 @@ This is pretty simple to do as there are merge modules for the C++ redistributab
 
 You will find the merge modules in a folder such as:
 
-```
+```text
 C:\Program Files (x86)\Common Files\Merge Modules
 ```
 

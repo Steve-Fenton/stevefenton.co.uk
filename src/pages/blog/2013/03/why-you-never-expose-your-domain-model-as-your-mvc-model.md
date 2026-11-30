@@ -47,14 +47,14 @@ public ActionResult Edit(User model) {
 
 So in this happy-path example you get the following automatic mapping…
 
-| POST                     | User                     |
-|--------------------------|--------------------------|
+| POST                       | User                       |
+|----------------------------|----------------------------|
 | EmailAddress=<abc@def.hij> | EmailAddress=<abc@def.hij> |
-| FirstName=John           | FirstName=John           |
-| LastName=Smith           | LastName=Smith           |
-|                          | UserId=0                 |
-|                          | Password=””              |
-|                          | UserRoleId=0             |
+| FirstName=John             | FirstName=John             |
+| LastName=Smith             | LastName=Smith             |
+|                            | UserId=0                   |
+|                            | Password=””                |
+|                            | UserRoleId=0               |
 
 Of course, this relies on the user not doing anything funky. Remember the first rule of web security? Never trust user input. What happens if the user starts experimenting by adding additional data to the POST (either by adding inputs to the HTML form, or by sending amended data in a raw POST?)
 

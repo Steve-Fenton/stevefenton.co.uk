@@ -66,7 +66,7 @@ Dialog sequence:
 </Wix>
 ```
 
-**app.config**
+## app.config
 
 Or indeed web.config… you need to add your app setting just like normal. No tokens are needed for this method, so you can leave your default values in. The default values will be replaced when the installer runs.
 
@@ -76,7 +76,7 @@ Or indeed web.config… you need to add your app setting just like normal. No to
 </appSettings>
 ```
 
-**MyProduct.wxs**
+## MyProduct.wxs
 
 I’m using the WiX util library, so you need to add the XML namespace to your documents (shown as “xmlns:util” below…):
 
@@ -108,7 +108,7 @@ In your component element… use the XmlFIle element from the util library to ta
     Value="[TCPPORT]" />
 ```
 
-**SettingsDlg.wxs**
+## SettingsDlg.wxs
 
 In your UI dialog (in a separate file named “SettingsDlg.wxs” in my case) … you need to add a label and an edit box to allow the user to input the data as part of the installation process. The Property attribute links the edit box to the property set up above. The Text property takes the current value of the Property and shows it, so the user can choose to leave your default value if they wish (thus making your installer 1,000 times more user friendly).
 

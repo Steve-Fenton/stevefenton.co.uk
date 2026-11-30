@@ -30,19 +30,19 @@ For example, if I added Auditing using AOP and I switched off all Auditing, the 
 
 AOP adds extra behaviour to a fold in your code. These folds are points in the execution of the code that you can insert additional code to be run. Aspect currently has four extension points that let you use some natural folds in your TypeScript code.
 
-**Before**
+### Before
 
 The “before” fold lets you execute some code before the original code is run.
 
-**After**
+### After
 
 The “after” fold lets you execute some code after the original code is run, on the condition that the original code worked. This could be interpreted as “after successful call”.
 
-**AfterAll**
+### AfterAll
 
 The “afterAll” fold lets you execute some code after the original code is run, no matter what the outcome of the original code was.
 
-**Error**
+### Error
 
 The “error” fold lets you execute some code if the original code throws an error.
 
@@ -60,7 +60,7 @@ Aspect.Weaver.error(
 
 For this example, I am going to write a really simple module that can be used to play with AOP. The Boxes module contains some code that lets us add and remove boxes to to an HTML page. When you instantiate a BoxManager, you tell it where on the page you want boxes to be added, then you simply call addBox or removeBox to add and remove div elements.
 
-*Boxes.ts*
+### Boxes.ts
 
 ```typescript
 module Boxes {
@@ -94,7 +94,7 @@ module Boxes {
 
 You might call this code like this:
 
-*app.ts*
+### app.ts
 
 ```typescript
 var boxManager = new Boxes.BoxManager('example');
@@ -113,7 +113,7 @@ In our Audit .ts file we create a function named “handler” that logs a messa
 
 I am then adding the handler to the “afterAll” fold of the addBox and removeBox methods.
 
-*Audit.ts*
+### Audit.ts
 
 ```typescript
 (function() {

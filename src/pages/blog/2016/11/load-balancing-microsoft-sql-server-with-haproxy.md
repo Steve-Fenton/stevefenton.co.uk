@@ -18,7 +18,7 @@ First, the databases in question are SQL 2012 Web Edition databases. They get po
 
 Here is the entire HAProxy config for a basic database load balancing listener, taking connections from a list of approved addresses and distributing them to three servers, depending on whether they appear to be up.
 
-```
+```text
 listen sql-db
     bind *:1433
     mode tcp

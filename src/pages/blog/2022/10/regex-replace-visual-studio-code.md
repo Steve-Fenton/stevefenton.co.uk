@@ -89,7 +89,7 @@ This matches the start, but the middle bit will differ per image. You'll need to
 
 Your complete RegEx is taking shape. You now have:
 
-```
+```regex
 \n!\[(.+?)\]
 ```
 
@@ -106,7 +106,7 @@ Finally, because you want to only consider images on their own line, you need to
 
 Here's the final RegEx:
 
-```
+```regex
 \n!\[(.+?)\]\((.+?)\)\n
 ```
 
@@ -153,7 +153,7 @@ You will still need to use linebreaks in your replace field, but *you don't need
 
 As you want to wrap your image in a `div` element, use the following replacement:
 
-```
+```text
 \n<div class="image">\n<img src="$1" alt="$2" />\n</div>\n
 ```
 

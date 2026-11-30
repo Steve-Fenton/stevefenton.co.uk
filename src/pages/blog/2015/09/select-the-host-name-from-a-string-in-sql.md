@@ -50,6 +50,6 @@ SET @WebAddress = 'https://www.stevefenton.co.uk?y=2015&m=09&t=get-argument-valu
 
 The result will be:
 
-```
+```text
 www.stevefenton.co.uk
 ```

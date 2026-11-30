@@ -25,7 +25,7 @@ We're going to use two sets of numbers, let's imagine these are test scores for 
 
 **Metro Coffee** has a great central location and collects scores from 21 customers over the course of the first day.
 
-```
+```text
 12, 3, 23, 32, 34, 76, 6, 23, 2, 23, 75, 23, 24, 34, 46, 34, 74, 8, 7, 96, 64
 ```
 
@@ -33,7 +33,7 @@ If we add up all these scores and divide the result by the number of customers, 
 
 **Alley Beans** is off the beaten track, so only collects scores from 4 customers on the first day.
 
-```
+```text
 76, 6, 23, 2
 ```
 
@@ -43,7 +43,7 @@ Adding these numbers up and dividing the total by 4 gives Alley Beans an average
 
 If you wanted to see an average customer score across all coffee shops, you might be tempted to sum the two averages and divide them by 2. For example….
 
-```
+```text
 (34 + 27) ÷ 2 = 30
 ```
 
@@ -55,7 +55,7 @@ How do we resolve this imbalance?
 
 If you have all of the original scores, you can get an accurate average by totalling up all the scores and dividing the total by the number of scores submitted. This is basically the same process we used to calculated the original numbers.
 
-```
+```text
 12, 3, 23, 32, 34, 76, 6, 23, 2, 23, 75, 23, 24, 34, 46, 34, 74, 8, 7, 96, 64, 76, 6, 23, 2
 ```
 

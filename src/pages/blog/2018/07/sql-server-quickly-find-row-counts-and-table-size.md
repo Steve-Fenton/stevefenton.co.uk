@@ -24,7 +24,7 @@ sp_spaceused MyMassiveTable
 
 And the output is similar to the below made up result:
 
-```
+```text
 name               rows                 reserved           data               index_size         unused
 ------------------ -------------------- ------------------ ------------------ ------------------ ------------------
 MyMassiveTable     113572103            477067904 KB       672320720 KB       5505568 KB         841616 KB

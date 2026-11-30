@@ -15,7 +15,7 @@ With the imminent arrival of Visual Studio Online Package Manager, which lets us
 
 If you head to the folder:
 
-```
+```text
 C:\Users\­bob.example\­AppData\­Roaming\­NuGet
 ```
 

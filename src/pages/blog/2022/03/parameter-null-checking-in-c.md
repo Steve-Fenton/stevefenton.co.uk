@@ -59,7 +59,7 @@ public void RunSomething(object myParam!!)
 
 Now the code you want to read is at the top of the method. Hooray. You can save thousands of lines of code across your codebase with this. Here's a quick algorithm for the savings.
 
-```
+```text
 (4 lines <em>x</em> parameter count) - (2 characters <em>x</em> parameter count)
 ```
 

@@ -135,8 +135,7 @@ You'll notice across the v3 Actions that you can do the same thing with fewer li
 
 Here are links to the available GitHub Actions for Octopus Deploy:
 
-- Create a zip file with [OctopusDeploy/create-zip-package-action@v3](https://github.com/marketplace/actions/create-zip-package-for-octopus-deploy) (or a Nuget package with [OctopusDeploy/create-nuget-package-action@v3
-](https://github.com/marketplace/actions/create-nuget-package-for-octopus-deploy))
+- Create a zip file with [OctopusDeploy/create-zip-package-action@v3](https://github.com/marketplace/actions/create-zip-package-for-octopus-deploy) (or a Nuget package with [OctopusDeploy/create-nuget-package-action@v3](https://github.com/marketplace/actions/create-nuget-package-for-octopus-deploy))
 - Push the package to Octopus with [OctopusDeploy/push-package-action@v3](https://github.com/marketplace/actions/push-package-to-octopus-deploy)
 - Send build information to Octopus with [OctopusDeploy/push-build-information-action@v3](https://github.com/marketplace/actions/push-build-information-to-octopus-deploy)
 - Create an Octopus Release with [OctopusDeploy/create-release-action@v3](https://github.com/marketplace/actions/create-release-in-octopus-deploy)

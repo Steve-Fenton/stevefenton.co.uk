@@ -55,9 +55,13 @@ The second edition paperback was published in 2024 with ISBN 979-8327759039.
 >
 > <cite>Graham (Amazon)</cite>
 
+<!-- -->
+
 > I enjoyed this book. I wish that it had existed a year ago when I embarked on the journey of implementing Octopus Deploy for a hosting provider and their customers…
 >
 > <cite>Joakim (Amazon)</cite>
+
+<!-- -->
 
 > Was in depth enough to get me up and running without too much guess work.
 >

@@ -30,7 +30,7 @@ You can’t login until you select a product. Selecting a product takes you to a
 
 I thought my connection had dropped, as the page took a whole minute, before Cloudflare stepped in to say:
 
-```
+```text
 What happened?
 
 You've requested a page on a website (www.moneysupermarket.co.uk)

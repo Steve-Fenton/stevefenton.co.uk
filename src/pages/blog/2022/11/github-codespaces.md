@@ -66,7 +66,7 @@ This may well be the only "new thing" you need to know to get up and running wit
 
 You can run your build commands as usual, for example:
 
-```
+```bash
 npm run build
 ```
 
@@ -74,7 +74,7 @@ My Codespaces build of 2,450 pages took 237 seconds on Codespaces vs 270 seconds
 
 But what about running the app? When you run things, they are made available on `localhost`, but Codespaces automatically exposes them on a special address.
 
-```
+```bash
 npm run preview
 ```
 

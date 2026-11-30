@@ -24,14 +24,14 @@ However, a neat utility called [license-checker](https://github.com/davglass/lic
 
 You can run license-checker with `npx`, with the following command:
 
-```
+```bash
 npx license-checker --out licenses.csv --csv
 ```
 
 This will generate a comma-separated file with an entry for each package, whether it's a direct dependency or a *friend of a friend*.
 
-| module name                 | license    | repository                              |
-|-----------------------------|------------|-----------------------------------------|
+| module name                 | license    | repository                                |
+|-----------------------------|------------|-------------------------------------------|
 | @ampproject/remapping@2.2.0 | Apache-2.0 | <https://github.com/ampproject/remapping> |
 | @astrojs/compiler@0.23.5    | MIT        | <https://github.com/withastro/compiler>   |
 | @astrojs/compiler@0.29.5    | MIT        | <https://github.com/withastro/compiler>   |
@@ -40,7 +40,7 @@ This will generate a comma-separated file with an entry for each package, whethe
 
 If you run this as part of your build process, you can fail the build if an unrecognised license appears in your dependencies. There's a flag to check this, which lets you pass a semi-colon-separated string of licenses:
 
-```
+```bash
 --onlyAllow "Apache-2.0;ISC;MIT" 
 ```
 
@@ -52,7 +52,7 @@ If there's a package with a license you don't allow, you'll get a warning:
 
 In my case, I run the following to drop the file into my downloads file:
 
-```
+```bash
 npx license-checker --out ./public/downloads/licenses.csv --csv --onlyAllow "0BSD;BSD-2-Clause;BSD-3-Clause;CC-BY-4.0;ISC;MIT;Apache-2.0;UNLICENSED"
 ```
 

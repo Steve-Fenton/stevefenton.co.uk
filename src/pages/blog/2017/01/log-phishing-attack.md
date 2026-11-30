@@ -17,7 +17,7 @@ n an error log or HTTP log phising attack, a deliberately bad request is generat
 
 The hope is that the referer string will be displayed in your cool web-based log aggregation and monitoring service as a hyperlink – tempting operations teams to click on the link as it might explain the issue. The link of course will lead to trouble.
 
- ```
+ ```text
 Exception type: MyCustomException
 AbsoluteUri: http://www.example.com/
 Referer: <a href="http://phishing-site-address.com/">Windows FAQ</a>

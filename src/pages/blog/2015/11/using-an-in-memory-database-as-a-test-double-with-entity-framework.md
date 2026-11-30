@@ -30,7 +30,7 @@ As far as the unit vs integration debate goes, having [had my brain re-wired by 
 
 So where do we start with swapping out the real database with an in memory database when testing? The good news is that there is a project that helps you to do this really simply called [Effort](http://effort.codeplex.com/) (Entity Framework Fake ObjectContext Realization Tool), which uses NMemory as the database. The bad news is, it operates at the DbConnection rather than the DbContext – but this is easy to manage. You can get Effort using NuGet:
 
-```
+```powershell
 PM> Install-Package Effort.EF6
 ```
 

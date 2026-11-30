@@ -49,7 +49,7 @@ END
 
 The output in the messages window will show you how you are getting on:
 
-```
+```text
 ...
 COUNT 265000
 COUNT 266000
@@ -84,7 +84,7 @@ END
 
 This shows the following output:
 
-```
+```text
 ...
 COUNT 4400
 COUNT 4300

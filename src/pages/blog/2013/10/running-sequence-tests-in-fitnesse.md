@@ -15,7 +15,7 @@ Following on from this week’s blog posts on [using Fitnesse in .NET](/blog/201
 
 Normal Fitnesse tests take a bunch of data and throw it a method you wrote – like this:
 
-```
+```text
 !contents -R2 -g -p -f -h
 !path C:\Source\AcceptanceTests\bin\Debug\AcceptanceTests.dll
 !define COMMAND_PATTERN {%m -r fitnesse.fitserver.FitServer %p}
@@ -32,7 +32,7 @@ Already, we can name our properties and methods in a way that makes sense to the
 
 With a sequence test, you can extend this idea by carefully naming the methods on the class so that each row reads nicely.
 
-```
+```text
 !| AcceptanceTests.SequenceTest |
 | Set Target | https://integration-test-box/API/ | Test User | Test Password |
 | Create Session | AdminUser |

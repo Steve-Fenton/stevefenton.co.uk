@@ -15,7 +15,7 @@ tags:
 
 If you are using [NCrunch awesomeness in Visual Studio](/blog/2011/12/some-handy-ncrunch-tips/), you may come across this slight bug. It is most likely to appear if you reference a COM component in your project:
 
-```
+```text
 (0): System.NullReferenceException: Object reference not set to an instance of an object.
  at Mono.Cecil.Cil.CodeReader.MoveTo(Int32 rva)
  at Mono.Cecil.Cil.CodeReader.ReadMethodBody()

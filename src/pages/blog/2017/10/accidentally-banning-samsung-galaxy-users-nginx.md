@@ -15,7 +15,7 @@ I was looking at a problem with a website that was sending a 0kb download to som
 
 After a bit of digging, we narrowed the problem down to the user agent string, and then eventually to the exact character in the user agent string:
 
-```
+```text
 User-Agent: Mozilla/5.0 (Linux; Android 5.0; SM-G900P Build/LRX21T) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/61.0.3163.100 Mobile Safari/537.36
 -----------------------------------------------X
 ```
@@ -24,7 +24,7 @@ The hyphen is the problem here and replaying the request with the hyphen removed
 
 After checking various locations for anything that might care about the user agent, an nginx rule was found:
 
-```
+```nginx
 if ($http_user_agent ~* (-)) {
     return 200;
 } 
@@ -34,7 +34,7 @@ The intention of this rule is to ban an empty user agent, assuming an empty one 
 
 The correct rule is actually:
 
-```
+```nginx
 if ($http_user_agent = "") {
     return 403;
 }   

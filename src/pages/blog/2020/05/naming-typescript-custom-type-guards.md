@@ -28,7 +28,7 @@ if (isCheckbox(elem)) {
 
 If we apply our lessons in logical reasoning from the critical thinking part of our philosophy education, we find a flaw in this statement.
 
-```
+```text
 All checkboxes have a checked attribute
 This element has a checked attribute
 Therefore this element is a checkbox
@@ -38,7 +38,7 @@ Not only does a checkbox not necessarily have a checked attribute (i.e. when it 
 
 A good example for this would be:
 
-```
+```text
 All swans have white feathers
 This bird has white feathers
 Therefore this bird is a swan

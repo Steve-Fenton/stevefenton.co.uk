@@ -146,6 +146,10 @@ Here is some of the feedback I received on this article - I responded personally
 
 > Hey there — thanks for the Kobo vs. Kindle piece. You have helped me decide which product I will purchase. The Kindle Paperwhite.
 
+<!-- -->
+
 > Hi Steve do you know how to get a hold of a Kobo senior manager, I have so many complaints about the staff and their incompetency, it is amazing! They are rude, don't know what they are doing which make them somewhat useless!
+
+<!-- -->
 
 > Thanks for that excellent clear, concise explanation of the benefits of Kindle v Kobo. You've sold me on the Kindle, but would you suggest waiting for the Paperwhite?

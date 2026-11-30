@@ -45,7 +45,7 @@ During a debug run, the memory and CPU used by the application is low/stable.
 
 Because the data is created from scratch during the process, [SQL index fragmentation](/blog/2018/05/sql-server-index-fragmentation/) will always be zero.
 
-```
+```text
 DatabaseName    TableName           IndexName    IndexType          AverageFragmentationPercent
 WebLogs         [dbo].[LogEntry]    cci          CLUSTERED INDEX    0
 ```

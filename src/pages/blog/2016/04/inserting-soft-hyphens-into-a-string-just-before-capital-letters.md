@@ -34,13 +34,13 @@ Customer&shy;Entitlement&shy;Repository.cs
 
 Soft hyphens only appear when they are needed, so when there is enough room, you’ll see:
 
-```
+```text
 CustomerEntitlementRepository.cs
 ```
 
 And when there isn’t enough room, you’ll see a variation such as:
 
-```
+```text
 CustomerEntitlement-
 Repository.cs
 ```

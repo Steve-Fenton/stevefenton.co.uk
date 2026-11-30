@@ -18,13 +18,13 @@ The most common cause of the 403 status code in my experience is a bad URI.
 
 So if the service is found at:
 
-```
+```text
 https://example.com/v2/customers/smith/john
 ```
 
 And you attempt to access it at (note the missing “s” in customers):
 
-```
+```text
 https://example.com/v2/customer/smith/john
 ```
 

@@ -26,7 +26,7 @@ The simple answer… running the same command in an elevated command prompt work
 
 If you still have a problem, you may need to re-install .NET with the version reporting problems with performance counters (usually .NET 2 has this issue).
 
-```
+```bat
 C:\Windows\system32>c:\Windows\Microsoft.NET\Framework\v2.0.50727\aspnet_regiis.exe -i
 ```
 
