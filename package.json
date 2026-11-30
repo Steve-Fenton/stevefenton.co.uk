@@ -1,7 +1,7 @@
 {
   "name": "stevefenton.co.uk",
   "type": "module",
-  "version": "1.0.32",
+  "version": "1.0.33",
   "private": true,
   "packageManager": "pnpm@10.22.0",
   "engines": {
@@ -30,8 +30,8 @@
     "@img/sharp-linux-x64": "^0.35.5",
     "astro-accelerator": "^7.1.41",
     "astro-accelerator-utils": "^0.3.121",
-    "cspell": "^10.5.1",
-    "cve-lite-cli": "^1.41.4",
+    "cspell": "^10.5.2",
+    "cve-lite-cli": "^1.42.0",
     "linkinator": "7.0.0",
     "optional": "^0.1.4",
     "rimraf": "^6.1.4",
