@@ -84,7 +84,6 @@ I'm aware these lists are growing rapidly, so I'll try to organize things a bit 
 
 - [What is Platform Engineering?](https://octopus.com/devops/platform-engineering/)
 - [When to adopt Platform Engineering (and when to choose a different solution)](https://octopus.com/devops/platform-engineering/when-to-adopt-platform-engineering/)
-- [How to measure Platform Engineering](https://thenewstack.io/how-to-measure-platform-engineering/)
 - [8 real-world reasons to adopt Platform Engineering](https://thenewstack.io/8-real-world-reasons-to-adopt-platform-engineering/)
 - [Patterns and anti-patters in Platform Engineering](https://octopus.com/devops/platform-engineering/patterns-anti-patterns/)
 - [Paved versus golden paths in Platform Engineering](https://octopus.com/blog/paved-versus-golden-paths-platform-engineering)
