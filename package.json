@@ -33,7 +33,7 @@
     "astro-accelerator": "^7.4.0",
     "astro-accelerator-utils": "^0.7.0",
     "cspell": "^10.5.2",
-    "cve-lite-cli": "^1.44.0",
+    "cve-lite-cli": "^1.43.0",
     "linkinator": "7.0.0",
     "markdownlint-cli2": "^0.23.3",
     "optional": "^0.1.4",
