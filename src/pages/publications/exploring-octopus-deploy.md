@@ -2,52 +2,45 @@
 title: Exploring Octopus Deploy
 navOrder: 1000
 pubDate: 2022-10-02
-modDate: 2024-06-12
-keywords: octopus deploy,book
-description: This book explains the concepts and features of Octopus Deploy that help you make your complex deployments and runbooks a breeze.
+modDate: 2026-12-02
+keywords: "octopus deploy,book"
+description: This book explains the concepts and features of Octopus that help you make your complex deployments and runbooks a breeze.
 bannerImage:
-  src: '/img/topic/books/exploring-octopus-deploy.jpg'
-  alt: 'Exploring Octopus Deploy: A journey to simplify deployments and operations tasks with powerful automation'
+  src: /img/topic/books/exploring-octopus-cover.jpg
+  alt: "Exploring Octopus: Powerful automation for modern software delivery. By Steve Fenton & Matt Allford."
 ---
 
-## New edition for 2024
+## New edition for 2026
 
-Welcome to Octopus! This book is for the explorers. The automators. The improvers. It's for all the software, platform, operations, and site-reliability engineers. It doesn't matter whether you just downloaded your first Octopus Deploy trial or you're an old friend. This book explains the concepts and features of Octopus Deploy that help you make your complex deployments and runbooks a breeze.
+Software changes now arrive faster than traditional pipelines can safely handle. Many deployment pipelines weren't built for that, and they can't keep up. Batches get bigger, feedback comes later, and the risk falls on the people who use the software.
 
-:::figure{.inset-medium}
-:img{src="/img/topic/books/exploring-octopus-deploy.jpg" alt="Exploring Octopus Deploy"}
-::figcaption[The cover of the second edition of Exploring Octopus Deploy]
-:::
-
-Excited? You can get a [free download of Exploring Octopus Deploy](https://octopus.com/publications/exploring-octopus-deploy) from the Octopus website.
-
-## A journey to simplify deployments and operations tasks with powerful automation
-
-You'll learn:
-
-- How automation brings more than just speed
-- What excellent deployments look like
-- What makes operations runbooks great
-- An overview of Octopus Deploy features, concepts, and terms
-- How you can use Octopus to level up deployments and runbooks
-
-The second edition is a complete rewrite of Exploring Octopus Deploy. It has been updated with all the features that have been added or updated since the first edition. Find out how to get the most from Octopus by using it for deployments, operations tasks, and self-service actions for your teams.
-
-## Free download
+Exploring Octopus is written for the software, platform, operations, and site reliability engineers who deal with this every day. Part I sets out a professional standard for modern software delivery. It explains why trunk-based development, ephemeral environments, feature flags, and progressive delivery are no longer optional, and why safety is what lets teams move fast. The stories behind the ideas come from the HMS Challenger expedition, the first automobile, and the construction of the RCA Building. The book also covers what great deployments and runbooks look like, Continuous Delivery principles, and DORA research on how automation affects team and organizational performance.
 
 [⇾ Free download from Octopus Deploy (PDF)](https://octopus.com/publications/exploring-octopus-deploy)
 
-## Buy the second edition paperback
+:::figure
 
-[⇾ Exploring Octopus Deploy on Amazon (UK)](https://www.amazon.co.uk/dp/B0D6VKQNBK/)
+:img{ src="/img/topic/books/exploring-octopus-cover.jpg" alt="Book cover: Exploring Octopus: Powerful automation for modern software delivery. A large blue watercolour octopus adorns the cover." loading="lazy" }
 
-[⇾ Exploring Octopus Deploy on Amazon (US)](https://www.amazon.com/dp/B0D6VKQNBK/)
+::figcaption[The cover of the third edition of Exploring Octopus]
 
-[⇾ Exploring Octopus Deploy on Amazon (AU)](https://www.amazon.com.au/dp/B0D6VKQNBK/)
+:::
 
-The first edition paperback was published in 2015 with ISBN 978-1326294441.
+## Powerful automation for modern software delivery
 
-The second edition paperback was published in 2024 with ISBN 979-8327759039.
+Part II is a tour of Octopus. Readers go from a first Kubernetes deployment to environments, lifecycles, tenants, channels, runbooks, Config as Code, GitOps with Argo CD, approvals and change control, and Platform Hub templates and policies. A new section covers safely bringing AI agents into the delivery process, with their own identities, scoped permissions, and audit trails.
+
+The book doesn't try to be a step-by-step manual. It shows what's possible, so readers recognize the right feature when a problem comes up. Some readers have just started a trial, and some have used Octopus for years. Both will find something here that makes deployments safer and calmer.
+
+## Get the book
+
+[⇾ Free download from Octopus Deploy (PDF)](https://octopus.com/publications/exploring-octopus-deploy)
+
+ISBNs:
+
+- First edition (2015): ISBN 978-1326294441
+- Second edition (2024): ISBN 979-8327759039
+- Third edition (2026): ISBN 978-1764961721
 
 ## Praise for the first edition
 
@@ -67,7 +60,16 @@ The second edition paperback was published in 2024 with ISBN 979-8327759039.
 >
 > <cite>Justin (Amazon)</cite>
 
+::::div{.simple-grid}
+
 :::figure{.inset-medium}
 :img{src="/img/2015/07/exploring-octopus-deploy.jpg" alt="Exploring Octopus Deploy"}
-::figcaption[The cover of the first edition of Exploring Octopus Deploy]
+::figcaption[The first edition]
 :::
+
+:::figure{.inset-medium}
+:img{src="/img/topic/books/exploring-octopus-deploy.jpg" alt="Exploring Octopus Deploy"}
+::figcaption[The second edition]
+:::
+
+::::

@@ -23,9 +23,9 @@ Whether or not you formally adopt the approach, Platform Engineering encourages 
 
 :::div{.simple-grid}
 
-:img{src="/img/topic/books/exploring-octopus-deploy.jpg" alt="Exploring Octopus Deploy"}
+:img{src="/img/topic/books/exploring-octopus-cover.jpg" alt="Exploring Octopus"}
 
-Want to find out more about Octopus Deploy? I've published a book called [Exploring Octopus Deploy](https://octopus.com/publications/exploring-octopus-deploy), which you can download for free or buy in paperback format from Amazon.
+Want to find out more about Octopus Deploy? I've published a book called [Exploring Octopus](https://octopus.com/publications/exploring-octopus-deploy), which you can download for free or buy in paperback format.
 
 :::
 

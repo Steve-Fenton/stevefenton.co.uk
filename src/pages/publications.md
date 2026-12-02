@@ -14,17 +14,38 @@ id: 105
 <article>
 <div class="list-item-image">
 
-:img{src="/img/topic/books/exploring-octopus-deploy.jpg" alt="Exploring Octopus Deploy - Second Edition"}
+:img{src="/img/topic/books/exploring-octopus-cover.jpg" alt="Exploring Octopus - Third Edition"}
 
 </div>
 
 :::div{.list-item-content}
 
-## Exploring Octopus Deploy
+## Exploring Octopus (third edition)
 
-The second edition of Exploring Octopus Deploy is written from the ground up to provide more concepts and less step-by-step guides.
+Software changes now arrive faster than traditional pipelines can safely handle. Many deployment pipelines weren't built for that, and they can't keep up. Batches get bigger, feedback comes later, and the risk falls on the people who use the software.
 
-[Read more about Exploring Octopus Deploy](/publications/exploring-octopus-deploy/).
+[Read more about Exploring Octopus](/publications/exploring-octopus-deploy/).
+
+:::
+
+</article>
+</li>
+
+<li class="list-item" data-destination="/publications/exploring-rego/" data-image="true">
+<article>
+<div class="list-item-image">
+
+:img{src="/img/topic/books/exploring-rego-cover.jpg" alt="Exploring Rego"}
+
+</div>
+
+:::div{.list-item-content}
+
+## Exploring Rego
+
+Each day, more of us bump into Rego, the language behind Open Policy Agent. Exploring Rego is the book for that moment: a thorough, hands-on guide to the language behind Open Policy Agent, written for engineers who need to go from "what does this even do" to "I can write, test, and ship this at scale with confidence."
+
+[Read more about Exploring Rego](/publications/exploring-rego/).
 
 :::
 
@@ -41,7 +62,7 @@ The second edition of Exploring Octopus Deploy is written from the ground up to 
 
 :::div{.list-item-content}
 
-## Pro TypeScript
+## Pro TypeScript (second edition)
 
 Explore the features of this innovative open source language in depth, from working with the type system through object-orientation to understanding the runtime and the TypeScript compiler.
 
@@ -116,21 +137,3 @@ An overview of how our team created a process that enabled us to write software 
 </li>
 
 </ul>
-
-## Notes on Publications
-
-If you are looking for fiction, my [Gothic tales can be found on my author website](https://smfenton.uk/).
-
-I have written a few books, but the images above show my active book projects:
-
-- [Exploring Octopus Deploy](/publications/exploring-octopus-deploy/)
-- [Pro TypeScript (Second Edition)](/publications/pro-typescript/)
-- [Web Ops Dashboards (Monitoring, Alerting, etc)](/publications/web-ops-dashboards-monitoring-and-alerting/)
-- [The Humans are Dead](/publications/the-humans-are-dead/)
-- [Cranked](/publications/cranked/).
-
-Please note that Pro TypeScript (Second Edition) is my prime book on the TypeScript language. My older TypeScript books are quite dated now. I wrote TypeScript for JavaScript Programmers in October 2012 and TypeScript for C# Programmers in July 2013.
-
-The first edition of Pro TypeScript, which took eight months to write, replaced all of these mini-book projects for me. The second edition of Pro TypeScript (January 2018) contains so many updates I can't rightly recommend any of the older books.
-
-If you have any questions about my active titles, [please get in touch](/contact/).
