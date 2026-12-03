@@ -2,6 +2,7 @@
 title: Davinci Resolve and video notes
 navOrder: 1000
 pubDate: 2026-11-09
+modDate: 2026-12-03
 keywords: "davinci resolve,ffmpeg"
 description: "Notes on Davinci Resolve and other video tools."
 ---
@@ -13,6 +14,20 @@ description: "Notes on Davinci Resolve and other video tools."
 3. Editing
 4. Add appropriate fade-in/out (but otherwise hard cut throughout)
 5. Insert pre-roll
+
+## Audio experiment
+
+Solo: My voice
+
+In the Fairlight tab:
+
+1. Add **Channel** --> **Dialog Processor** and use the "Male VO" preset
+2. Add **EQ** --> **Fairlight FX** --> **EQ**
+   1. (n.a)
+   2. -20, 100
+   3. Leave
+   4. +5, 1.6k
+   5. -5, 6.4k
 
 ### Exporting
 
