@@ -29,6 +29,12 @@ In the Fairlight tab:
    4. +5, 1.6k
    5. -5, 6.4k
 
+## Remotion
+
+1. Do the initial edit so the audio is "ready to go"
+2. Generate an each-word transcript
+3. Use the transcript to sync a remotion animation to the words
+
 ### Exporting
 
 Export settings
