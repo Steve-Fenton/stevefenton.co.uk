@@ -13,7 +13,6 @@ I'm aware these lists are growing rapidly, so I'll try to organize things a bit 
 
 ## Crucial ideas
 
-- [CI is not CD](https://thenewstack.io/ci-is-not-cd/)
 - [Transformations always fail, especially when they succeed](https://thenewstack.io/the-cautionary-tale-of-the-browser-wars-and-why-business-transformations-often-fail/)
 
 ## DevOps and Continuous Delivery
