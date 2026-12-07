@@ -4,6 +4,7 @@ dist/
 .cache/
 .log/
 .starmark/
+.pnpm-store/
 
 # dependencies
 node_modules/
