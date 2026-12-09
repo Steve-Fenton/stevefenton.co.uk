@@ -130,6 +130,7 @@ I'm aware these lists are growing rapidly, so I'll try to organize things a bit 
 - [Developers are addicted to AI, and managers are making it worse](https://thenewstack.io/study-developers-are-addicted/)
 - [AI and the Midas problem](https://thenewstack.io/ai-commoditizes-software-value/)
 - [Deployment throughput shows where AI coding gains stall](https://thenewstack.io/deployment-throughput-shows-where-ai-coding-gains-stall/)
+- [AI/CD](https://octopus.com/blog/ai-cd)
 
 ## Software delivery history
 
