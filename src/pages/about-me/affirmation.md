@@ -105,14 +105,6 @@ Barker talks about taking things seriously only at the right moment:
 11. [Rancher Desktop](https://rancherdesktop.io)
 12. Whisper Notes - Transcription (App store)
 
-To add... Homebrew and commands to install the stuff I want!
-
-- `brew install ffmpeg`
-
-## Davinci tips
-
-These tips have a new home in the [Davinci Resolve notes](/about-me/davinci-resolve-notes/)
-
 ## Tech diet
 
 Moved to [smol tech](/about-me/smol-tech/)

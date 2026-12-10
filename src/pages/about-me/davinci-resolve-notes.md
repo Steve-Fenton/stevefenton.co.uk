@@ -83,6 +83,8 @@ When exporting, you need to switch on subtitle exports and use **Burn to Video**
 
 ## Video snips
 
+- `brew install ffmpeg`
+
 - Grab with [yt-dlp](https://github.com/yt-dlp/yt-dlp?tab=readme-ov-file#usage-and-options)!
 - Adjust with FFMPEG (`brew install ffmpeg`)
 
@@ -102,4 +104,10 @@ Reduce file size by running it through FFMPEG for a 1080p output.
 
 ```bash
 ffmpeg -i input.mov -vf scale=-1:1080 output.mov
+```
+
+And even more so (good for social):
+
+```bash
+ffmpeg -i input.mov -vf "scale=1080:-2" -c:v libx265 -crf 28 -preset slow -tag:v hvc1 -c:a aac -b:a 128k output.mp4
 ```
