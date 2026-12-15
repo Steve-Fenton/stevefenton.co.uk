@@ -11,10 +11,6 @@ I've written for Octopus Deploy, The New Stack, DORA, and more. Here is some con
 
 I'm aware these lists are growing rapidly, so I'll try to organize things a bit as I add more content.
 
-## Crucial ideas
-
-- [Transformations always fail, especially when they succeed](https://thenewstack.io/the-cautionary-tale-of-the-browser-wars-and-why-business-transformations-often-fail/)
-
 ## DevOps and Continuous Delivery
 
 - [DevOps uses a capability model, not a maturity model](https://octopus.com/blog/devops-uses-capability-not-maturity)
