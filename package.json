@@ -1,7 +1,7 @@
 {
   "name": "stevefenton.co.uk",
   "type": "module",
-  "version": "1.0.38",
+  "version": "1.0.39",
   "private": true,
   "packageManager": "pnpm@10.22.0",
   "engines": {
