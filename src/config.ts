@@ -44,11 +44,6 @@ export const SITE = {
 		headers: [],
 		search: ['dialog','headings'],
 	},
-	images: {
-		contentSize: '(max-width: 860px) 100vw, 620px',
-		listerSize: '(max-width: 860px) 90vw, 372px',
-		authorSize: '50px',
-	}
 };
 
 // Default image for OG: Tags
