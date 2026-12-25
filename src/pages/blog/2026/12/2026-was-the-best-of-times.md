@@ -19,7 +19,8 @@ tags:
 
 The start of this article should, I feel, acknowledge that this year has been heroically tough. If there was such a thing as full-stack fatigue, this is the year of it. If you feel burned out or bent double by the allostatic load, it's not your fault. Now more than ever, the workers need to set boundaries and find the rest they deeply need.
 
-Skimming the political details, I can confirm that a return to boring old "moaning about the details" politics has been a welcome relief from the scandalous, explosive politics that came before. Ah, the bliss of arguing about how the British Broadcasting Corporation should be funded. What a relief. I wish you all numbingly dull politics.  
+Skimming the political details, I can confirm that a return to boring old "moaning about the details" politics has been a welcome relief from the scandalous, explosive politics that came before. Ah, the bliss of arguing about how the British Broadcasting Corporation should be funded. What a relief. I wish you all numbingly dull politics.
+
 Let's switch to the best of times for a moment.
 
 ## The best of times
